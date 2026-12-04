@@ -6,10 +6,10 @@ re-run: the DNS measurements, the onchain reads and the local gas tests.
 The files in `data/` and `results/` are the run of **4 December 2026** (onchain reads pinned to block 26,550,814;
 DNS answers live at query time). A re-run measures DNS as it is on that day, so some zones may differ.
 
-In this run every TLD figure in the post reproduces exactly. Imported names moved slightly against the earlier
-4 December pass: 1,144 validate (earlier 1,145), and 164 sign with an RSA key under 2,048 bits (earlier 163). The
-extra one is `xqz.ca`: it served no DNSKEY to the algorithm pass at 22:27Z and a DNSKEY set signed with 1,024-bit
-keys to the key pass at 22:33Z, with no DS at its parent, so it does not validate.
+One zone answered differently in the two DNS passes. `xqz.ca` (imported) served no DNSKEY to the algorithm pass at
+22:27Z, and a DNSKEY set signed with 1,024-bit keys to the key pass at 22:33Z. Its parent has no DS for it, so it does
+not validate. It is therefore "unsigned" in `imported-algorithm-buckets.csv` and "< 2,048 bits" in
+`rsa-signing-keys.csv`.
 
 ## Claim → file
 
