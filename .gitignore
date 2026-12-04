@@ -1,0 +1,5 @@
+*-answers.txt
+unbound.conf
+root.key
+__pycache__/
+.venv/

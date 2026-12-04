@@ -1,0 +1,46 @@
+No files changed, compilation skipped
+
+Ran 6 tests for test/PqSizes.t.sol:PqSizesTest
+[PASS] test_chain_csk() (gas: 15530264)
+Logs:
+  chain-csk n=1 rrset=1346 sig=2420 calldata=4068 zeros=328
+      calldataGas=61152 floorGas=152880 execGas=102667 execGasThisRRset=102667
+  chain-csk n=2 rrset=71 sig=2420 calldata=6756 zeros=564
+      calldataGas=101328 floorGas=253320 execGas=155311 execGasThisRRset=52644
+  chain-csk n=3 rrset=1356 sig=2420 calldata=10724 zeros=779
+      calldataGas=162236 floorGas=405590 execGas=267480 execGasThisRRset=112169
+  chain-csk n=4 rrset=84 sig=2420 calldata=13412 zeros=1002
+      calldataGas=202568 floorGas=506420 execGas=328239 execGasThisRRset=60759
+  chain-csk n=5 rrset=1372 sig=2420 calldata=17380 zeros=1223
+      calldataGas=263404 floorGas=658510 execGas=443645 execGasThisRRset=115406
+  chain-csk n=6 rrset=106 sig=2420 calldata=20100 zeros=1443
+      calldataGas=304284 floorGas=760710 execGas=511799 execGasThisRRset=68154
+
+[PASS] test_chain_kskzsk() (gas: 18310162)
+Logs:
+  chain-ksk-zsk n=1 rrset=2673 sig=2420 calldata=5380 zeros=307
+      calldataGas=82396 floorGas=205990 execGas=139950 execGasThisRRset=139950
+  chain-ksk-zsk n=2 rrset=71 sig=2420 calldata=8068 zeros=531
+      calldataGas=122716 floorGas=306790 execGas=189171 execGasThisRRset=49221
+  chain-ksk-zsk n=3 rrset=2688 sig=2420 calldata=13348 zeros=759
+      calldataGas=204460 floorGas=511150 execGas=344799 execGasThisRRset=155628
+  chain-ksk-zsk n=4 rrset=84 sig=2420 calldata=16036 zeros=979
+      calldataGas=244828 floorGas=612070 execGas=403134 execGasThisRRset=58335
+  chain-ksk-zsk n=5 rrset=2712 sig=2420 calldata=21348 zeros=1196
+      calldataGas=327216 floorGas=818040 execGas=563844 execGasThisRRset=160710
+  chain-ksk-zsk n=6 rrset=106 sig=2420 calldata=24068 zeros=1402
+      calldataGas=368264 floorGas=920660 execGas=630625 execGasThisRRset=66781
+
+[PASS] test_draftVectors_exactCalldataToVerifier() (gas: 3121388)
+[PASS] test_draftVectors_parseAndVerify() (gas: 7227307)
+Logs:
+  draft n=1 rrset=1370 sig=2420 calldata=4068 zeros=305
+      calldataGas=61428 floorGas=153570 execGas=111517 execGasThisRRset=111517
+  draft n=2 rrset=74 sig=2420 calldata=6756 zeros=522
+      calldataGas=101832 floorGas=254580 execGas=171829 execGasThisRRset=60312
+
+[PASS] test_draftVectors_stubReceivesFullSizes() (gas: 6564120)
+[PASS] test_draftVectors_wrongDSRejected() (gas: 2967077)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 18.18ms (39.55ms CPU time)
+
+Ran 1 test suite in 92.16ms (18.18ms CPU time): 6 tests passed, 0 failed, 0 skipped (6 total tests)

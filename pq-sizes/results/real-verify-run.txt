@@ -1,0 +1,22 @@
+No files changed, compilation skipped
+
+Ran 4 tests for test/PqSizesMLDSA.t.sol:PqSizesMLDSATest
+[PASS] test_chain_csk_real() (gas: 20745649)
+Logs:
+  chain-csk: RRsets=6 calldata=20100 execGas(real verify)=9089069
+
+[PASS] test_chain_kskzsk_real() (gas: 23514200)
+Logs:
+  chain-ksk-zsk: RRsets=6 calldata=24068 execGas(real verify)=10444553
+
+[PASS] test_draft_real() (gas: 8500104)
+Logs:
+  draft (DNSKEY + MX): RRsets=2 calldata=6756 execGas(real verify)=3041239
+
+[PASS] test_oneVerify_draftMX() (gas: 4949228)
+Logs:
+  one verify() of the draft MX RRSIG, direct: gas=1271526
+
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 37.93ms (72.59ms CPU time)
+
+Ran 1 test suite in 95.90ms (37.93ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)

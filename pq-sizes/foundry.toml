@@ -1,0 +1,25 @@
+[profile.default]
+src = "src"
+test = "test"
+libs = ["lib"]
+solc_version = "0.8.26"
+optimizer = true
+optimizer_runs = 1000000
+evm_version = "paris"
+remappings = [
+  "forge-std/=lib/forge-std/src/",
+  "@ensdomains/buffer/contracts/=lib/buffer/",
+  "@openzeppelin/contracts-v5/=lib/oz5/",
+]
+gas_limit = "18446744073709551615"
+fs_permissions = [{ access = "read", path = "./vectors" }]
+no_match_contract = "PqSizesMLDSATest"   # needs osaka: FOUNDRY_PROFILE=fb
+
+# Real ML-DSA-44 verification (optional part): Fireblocks evm-ml-dsa-verifier cca262b targets osaka, so this profile
+# runs the EVM at osaka. The oracle is recompiled for osaka here; the stub figures come from the default (paris) profile.
+[profile.fb]
+evm_version = "osaka"
+out = "out-fb"
+cache_path = "cache-fb"
+no_match_contract = "^$"
+match_contract = "PqSizesMLDSATest"
