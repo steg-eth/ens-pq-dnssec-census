@@ -1,0 +1,10 @@
+bucket,zones,claims
+alg 13,961,1080
+unsigned,416,459
+NXDOMAIN,372,409
+alg 8,181,199
+signed but not validating,48,51
+"no answer (servers fail or refuse, even with CD)",21,21
+"signed but not validating (DS at parent, no DNSKEY served)",16,17
+no zone of its own (name inside parent zone),4,4
+other: alg 15 (Ed25519),2,2

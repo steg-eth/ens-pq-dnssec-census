@@ -1,0 +1,11 @@
+bucket,tlds
+alg 8,907
+alg 13,229
+unsigned,56
+other: alg 8 + alg 13,42
+alg 10,25
+NXDOMAIN,21
+signed but not validating,9
+other: alg 15 (Ed25519),2
+alg 5/7,2
+other: alg 14 (ECDSA P-384),1

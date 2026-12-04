@@ -1,0 +1,1295 @@
+tld,bucket,signing_algs,dnskey_status,validated_ad
+aaa,other: alg 8 + alg 13,8+13,NOERROR,true
+aarp,other: alg 8 + alg 13,8+13,NOERROR,true
+abb,alg 8,8,NOERROR,true
+abbott,alg 8,8,NOERROR,true
+abbvie,alg 8,8,NOERROR,true
+abc,alg 8,8,NOERROR,true
+able,other: alg 8 + alg 13,8+13,NOERROR,true
+abogado,alg 13,13,NOERROR,true
+abudhabi,alg 8,8,NOERROR,true
+ac,alg 8,8,NOERROR,true
+academy,alg 8,8,NOERROR,true
+accenture,alg 8,8,NOERROR,true
+accountant,other: alg 8 + alg 13,8+13,NOERROR,true
+accountants,alg 8,8,NOERROR,true
+aco,alg 8,8,NOERROR,true
+actor,alg 8,8,NOERROR,true
+ad,alg 8,8,NOERROR,true
+ads,alg 8,8,NOERROR,true
+adult,alg 13,13,NOERROR,true
+ae,unsigned,,NOERROR,false
+aeg,alg 8,8,NOERROR,true
+aero,alg 8,8,NOERROR,true
+aetna,other: alg 8 + alg 13,8+13,NOERROR,true
+af,alg 8,8,NOERROR,true
+afl,other: alg 8 + alg 13,8+13,NOERROR,true
+africa,alg 8,8,NOERROR,true
+ag,alg 8,8,NOERROR,true
+agakhan,alg 8,8,NOERROR,true
+agency,alg 8,8,NOERROR,true
+ai,alg 8,8,NOERROR,true
+aig,other: alg 8 + alg 13,8+13,NOERROR,true
+airbus,alg 8,8,NOERROR,true
+airforce,alg 8,8,NOERROR,true
+airtel,other: alg 8 + alg 13,8+13,NOERROR,true
+akdn,alg 8,8,NOERROR,true
+al,alg 13,13,NOERROR,true
+alibaba,alg 13,13,NOERROR,true
+alipay,alg 8,8,NOERROR,true
+allfinanz,alg 8,8,NOERROR,true
+allstate,alg 8,8,NOERROR,true
+ally,other: alg 8 + alg 13,8+13,NOERROR,true
+alsace,alg 13,13,NOERROR,true
+alstom,alg 10,10,NOERROR,true
+am,alg 13,13,NOERROR,true
+amazon,alg 8,8,NOERROR,true
+americanexpress,other: alg 8 + alg 13,8+13,NOERROR,true
+americanfamily,other: alg 8 + alg 13,8+13,NOERROR,true
+amex,other: alg 8 + alg 13,8+13,NOERROR,true
+amfam,other: alg 8 + alg 13,8+13,NOERROR,true
+amica,other: alg 8 + alg 13,8+13,NOERROR,true
+amsterdam,alg 13,13,NOERROR,true
+analytics,other: alg 8 + alg 13,8+13,NOERROR,true
+android,alg 8,8,NOERROR,true
+anquan,alg 8,8,NOERROR,true
+anz,other: alg 8 + alg 13,8+13,NOERROR,true
+ao,unsigned,,NOERROR,false
+aol,alg 8,8,NOERROR,true
+apartments,alg 8,8,NOERROR,true
+app,alg 8,8,NOERROR,true
+apple,alg 13,13,NOERROR,true
+aq,unsigned,,NOERROR,false
+aquarelle,alg 13,13,NOERROR,true
+ar,alg 8,8,NOERROR,true
+arab,alg 8,8,NOERROR,true
+aramco,other: alg 8 + alg 13,8+13,NOERROR,true
+archi,alg 8,8,NOERROR,true
+army,alg 8,8,NOERROR,true
+arpa,alg 8,8,NOERROR,true
+art,alg 8,8,NOERROR,true
+arte,alg 8,8,NOERROR,true
+as,alg 8,8,NOERROR,true
+asda,alg 8,8,NOERROR,true
+asia,alg 8,8,NOERROR,true
+associates,alg 8,8,NOERROR,true
+at,alg 13,13,NOERROR,true
+athleta,other: alg 8 + alg 13,8+13,NOERROR,true
+attorney,alg 8,8,NOERROR,true
+au,alg 8,8,NOERROR,true
+auction,alg 8,8,NOERROR,true
+audi,alg 8,8,NOERROR,true
+audible,alg 8,8,NOERROR,true
+audio,alg 13,13,NOERROR,true
+auspost,other: alg 8 + alg 13,8+13,NOERROR,true
+author,alg 8,8,NOERROR,true
+auto,alg 13,13,NOERROR,true
+autos,alg 8,8,NOERROR,true
+avianca,NXDOMAIN,,NXDOMAIN,true
+aw,alg 13,13,NOERROR,true
+aws,alg 8,8,NOERROR,true
+ax,alg 8,8,NOERROR,true
+axa,other: alg 8 + alg 13,8+13,NOERROR,true
+az,alg 8,8,NOERROR,true
+azure,alg 8,8,NOERROR,true
+ba,unsigned,,NOERROR,false
+baby,alg 8,8,NOERROR,true
+baidu,alg 8,8,NOERROR,true
+banamex,other: alg 8 + alg 13,8+13,NOERROR,true
+bananarepublic,NXDOMAIN,,NXDOMAIN,true
+band,alg 8,8,NOERROR,true
+bank,alg 13,13,NOERROR,true
+bar,alg 13,13,NOERROR,true
+barcelona,alg 10,10,NOERROR,true
+barclaycard,alg 8,8,NOERROR,true
+barclays,alg 8,8,NOERROR,true
+barefoot,alg 8,8,NOERROR,true
+bargains,alg 8,8,NOERROR,true
+baseball,other: alg 8 + alg 13,8+13,NOERROR,true
+basketball,other: alg 8 + alg 13,8+13,NOERROR,true
+bauhaus,alg 10,10,NOERROR,true
+bayern,alg 8,8,NOERROR,true
+bb,unsigned,,NOERROR,false
+bbc,alg 8,8,NOERROR,true
+bbt,alg 8,8,NOERROR,true
+bbva,alg 8,8,NOERROR,true
+bcg,alg 8,8,NOERROR,true
+bcn,alg 10,10,NOERROR,true
+be,alg 13,13,NOERROR,true
+beats,alg 13,13,NOERROR,true
+beauty,alg 8,8,NOERROR,true
+beer,alg 13,13,NOERROR,true
+bentley,NXDOMAIN,,NXDOMAIN,true
+berlin,alg 8,8,NOERROR,true
+best,alg 8,8,NOERROR,true
+bestbuy,alg 8,8,NOERROR,true
+bet,alg 8,8,NOERROR,true
+bf,alg 13,13,NOERROR,true
+bg,alg 8,8,NOERROR,true
+bh,alg 13,13,NOERROR,true
+bharti,other: alg 8 + alg 13,8+13,NOERROR,true
+bi,alg 13,13,NOERROR,true
+bible,other: alg 8 + alg 13,8+13,NOERROR,true
+bid,other: alg 8 + alg 13,8+13,NOERROR,true
+bike,alg 8,8,NOERROR,true
+bing,alg 8,8,NOERROR,true
+bingo,alg 8,8,NOERROR,true
+bio,alg 8,8,NOERROR,true
+biz,alg 13,13,NOERROR,true
+bj,alg 8,8,NOERROR,true
+black,alg 8,8,NOERROR,true
+blackfriday,alg 13,13,NOERROR,true
+blockbuster,alg 13,13,NOERROR,true
+blog,alg 8,8,NOERROR,true
+bloomberg,alg 8,8,NOERROR,true
+blue,alg 8,8,NOERROR,true
+bm,alg 8,8,NOERROR,true
+bms,alg 8,8,NOERROR,true
+bmw,alg 8,8,NOERROR,true
+bn,alg 8,8,NOERROR,true
+bnpparibas,alg 8,8,NOERROR,true
+bo,unsigned,,NOERROR,false
+boats,alg 8,8,NOERROR,true
+boehringer,alg 8,8,NOERROR,true
+bofa,alg 8,8,NOERROR,true
+bom,alg 13,13,NOERROR,true
+bond,alg 8,8,NOERROR,true
+boo,alg 8,8,NOERROR,true
+book,alg 8,8,NOERROR,true
+booking,other: alg 8 + alg 13,8+13,NOERROR,true
+bosch,alg 8,8,NOERROR,true
+bostik,alg 13,13,NOERROR,true
+boston,alg 13,13,NOERROR,true
+bot,alg 8,8,NOERROR,true
+boutique,alg 8,8,NOERROR,true
+box,alg 8,8,NOERROR,true
+br,alg 13,13,NOERROR,true
+bradesco,alg 8,8,NOERROR,true
+bridgestone,alg 8,8,NOERROR,true
+broadway,alg 8,8,NOERROR,true
+broker,alg 8,8,NOERROR,true
+brother,alg 8,8,NOERROR,true
+brussels,alg 13,13,NOERROR,true
+bs,unsigned,,NOERROR,false
+bt,alg 8,8,NOERROR,true
+build,alg 8,8,NOERROR,true
+builders,alg 8,8,NOERROR,true
+business,alg 8,8,NOERROR,true
+buy,alg 8,8,NOERROR,true
+buzz,other: alg 8 + alg 13,8+13,NOERROR,true
+bv,alg 13,13,NOERROR,true
+bw,alg 13,13,NOERROR,true
+by,alg 13,13,NOERROR,true
+bz,alg 8,8,NOERROR,true
+bzh,alg 13,13,NOERROR,true
+ca,alg 13,13,NOERROR,true
+cab,alg 8,8,NOERROR,true
+cafe,alg 8,8,NOERROR,true
+cal,alg 8,8,NOERROR,true
+call,alg 8,8,NOERROR,true
+calvinklein,other: alg 8 + alg 13,8+13,NOERROR,true
+cam,alg 8,8,NOERROR,true
+camera,alg 8,8,NOERROR,true
+camp,alg 8,8,NOERROR,true
+canon,alg 8,8,NOERROR,true
+capetown,other: alg 8 + alg 13,8+13,NOERROR,true
+capital,alg 8,8,NOERROR,true
+capitalone,other: alg 8 + alg 13,8+13,NOERROR,true
+car,alg 13,13,NOERROR,true
+caravan,other: alg 8 + alg 13,8+13,NOERROR,true
+cards,alg 8,8,NOERROR,true
+care,alg 8,8,NOERROR,true
+career,alg 8,8,NOERROR,true
+careers,alg 8,8,NOERROR,true
+cars,alg 13,13,NOERROR,true
+casa,alg 13,13,NOERROR,true
+case,alg 13,13,NOERROR,true
+cash,alg 8,8,NOERROR,true
+casino,alg 8,8,NOERROR,true
+cat,alg 10,10,NOERROR,true
+catering,alg 8,8,NOERROR,true
+catholic,other: alg 8 + alg 13,8+13,NOERROR,true
+cba,other: alg 8 + alg 13,8+13,NOERROR,true
+cbn,other: alg 8 + alg 13,8+13,NOERROR,true
+cbre,other: alg 8 + alg 13,8+13,NOERROR,true
+cc,alg 13,13,NOERROR,true
+cd,unsigned,,NOERROR,false
+center,alg 8,8,NOERROR,true
+ceo,alg 8,8,NOERROR,true
+cern,alg 8,8,NOERROR,true
+cf,unsigned,,NOERROR,false
+cfa,alg 8,8,NOERROR,true
+cfd,alg 8,8,NOERROR,true
+cg,unsigned,,NOERROR,false
+ch,alg 13,13,NOERROR,true
+chanel,alg 8,8,NOERROR,true
+channel,alg 8,8,NOERROR,true
+charity,alg 8,8,NOERROR,true
+chase,alg 8,8,NOERROR,true
+chat,alg 8,8,NOERROR,true
+cheap,alg 8,8,NOERROR,true
+chintai,alg 8,8,NOERROR,true
+christmas,alg 13,13,NOERROR,true
+chrome,alg 8,8,NOERROR,true
+church,alg 8,8,NOERROR,true
+ci,alg 13,13,NOERROR,true
+cipriani,alg 8,8,NOERROR,true
+circle,alg 8,8,NOERROR,true
+cisco,alg 8,8,NOERROR,true
+citadel,alg 8,8,NOERROR,true
+citi,alg 8,8,NOERROR,true
+citic,alg 8,8,NOERROR,true
+city,alg 8,8,NOERROR,true
+cl,alg 8,8,NOERROR,true
+claims,alg 8,8,NOERROR,true
+cleaning,alg 8,8,NOERROR,true
+click,alg 13,13,NOERROR,true
+clinic,alg 8,8,NOERROR,true
+clinique,alg 8,8,NOERROR,true
+clothing,alg 8,8,NOERROR,true
+cloud,alg 13,13,NOERROR,true
+club,alg 13,13,NOERROR,true
+clubmed,alg 8,8,NOERROR,true
+cm,alg 13,13,NOERROR,true
+cn,alg 8,8,NOERROR,true
+co,alg 8,8,NOERROR,true
+coach,alg 8,8,NOERROR,true
+codes,alg 8,8,NOERROR,true
+coffee,alg 8,8,NOERROR,true
+college,alg 8,8,NOERROR,true
+cologne,other: alg 8 + alg 13,8+13,NOERROR,true
+com,alg 13,13,NOERROR,true
+comcast,NXDOMAIN,,NXDOMAIN,true
+commbank,alg 8,8,NOERROR,true
+community,alg 8,8,NOERROR,true
+company,alg 8,8,NOERROR,true
+compare,alg 13,13,NOERROR,true
+computer,alg 8,8,NOERROR,true
+comsec,alg 13,13,NOERROR,true
+condos,alg 8,8,NOERROR,true
+construction,alg 8,8,NOERROR,true
+consulting,alg 8,8,NOERROR,true
+contact,alg 8,8,NOERROR,true
+contractors,alg 8,8,NOERROR,true
+cooking,alg 13,13,NOERROR,true
+cool,alg 8,8,NOERROR,true
+coop,alg 13,13,NOERROR,true
+corsica,alg 13,13,NOERROR,true
+country,alg 13,13,NOERROR,true
+coupon,alg 8,8,NOERROR,true
+coupons,alg 8,8,NOERROR,true
+courses,alg 13,13,NOERROR,true
+cpa,alg 8,8,NOERROR,true
+cr,alg 13,13,NOERROR,true
+credit,alg 8,8,NOERROR,true
+creditcard,alg 8,8,NOERROR,true
+creditunion,alg 13,13,NOERROR,true
+cricket,alg 8,8,NOERROR,true
+crown,alg 8,8,NOERROR,true
+crs,alg 8,8,NOERROR,true
+cruise,alg 8,8,NOERROR,true
+cruises,alg 8,8,NOERROR,true
+cu,unsigned,,NOERROR,false
+cuisinella,alg 8,8,NOERROR,true
+cv,signed but not validating,13,NOERROR,false
+cw,unsigned,,NOERROR,false
+cx,alg 8,8,NOERROR,true
+cy,alg 13,13,NOERROR,true
+cymru,alg 8,8,NOERROR,true
+cyou,alg 13,13,NOERROR,true
+cz,alg 13,13,NOERROR,true
+dabur,NXDOMAIN,,NXDOMAIN,true
+dad,alg 8,8,NOERROR,true
+dance,alg 8,8,NOERROR,true
+data,alg 13,13,NOERROR,true
+date,alg 8,8,NOERROR,true
+dating,alg 8,8,NOERROR,true
+datsun,alg 8,8,NOERROR,true
+day,alg 8,8,NOERROR,true
+dclk,alg 8,8,NOERROR,true
+dds,alg 13,13,NOERROR,true
+de,alg 8,8,NOERROR,true
+deal,alg 8,8,NOERROR,true
+dealer,alg 8,8,NOERROR,true
+deals,alg 8,8,NOERROR,true
+degree,alg 8,8,NOERROR,true
+delivery,alg 8,8,NOERROR,true
+dell,alg 8,8,NOERROR,true
+deloitte,alg 13,13,NOERROR,true
+delta,alg 8,8,NOERROR,true
+democrat,alg 8,8,NOERROR,true
+dental,alg 8,8,NOERROR,true
+dentist,alg 8,8,NOERROR,true
+desi,alg 8,8,NOERROR,true
+design,alg 13,13,NOERROR,true
+dev,alg 8,8,NOERROR,true
+dhl,alg 13,13,NOERROR,true
+diamonds,alg 8,8,NOERROR,true
+diet,alg 13,13,NOERROR,true
+digital,alg 8,8,NOERROR,true
+direct,alg 8,8,NOERROR,true
+directory,alg 8,8,NOERROR,true
+discount,alg 8,8,NOERROR,true
+discover,alg 8,8,NOERROR,true
+dish,alg 13,13,NOERROR,true
+diy,alg 13,13,NOERROR,true
+dj,alg 8,8,NOERROR,true
+dk,alg 13,13,NOERROR,true
+dm,alg 13,13,NOERROR,true
+dnp,alg 8,8,NOERROR,true
+do,unsigned,,NOERROR,false
+docs,alg 8,8,NOERROR,true
+doctor,alg 8,8,NOERROR,true
+dog,alg 8,8,NOERROR,true
+domains,alg 8,8,NOERROR,true
+dot,alg 13,13,NOERROR,true
+download,alg 8,8,NOERROR,true
+drive,alg 8,8,NOERROR,true
+dtv,alg 13,13,NOERROR,true
+dubai,alg 8,8,NOERROR,true
+dunlop,NXDOMAIN,,NXDOMAIN,true
+dupont,alg 8,8,NOERROR,true
+durban,other: alg 8 + alg 13,8+13,NOERROR,true
+dvag,alg 8,8,NOERROR,true
+dvr,alg 13,13,NOERROR,true
+dz,alg 8,8,NOERROR,true
+earth,alg 8,8,NOERROR,true
+eat,alg 8,8,NOERROR,true
+ec,alg 13,13,NOERROR,true
+eco,alg 8,8,NOERROR,true
+edeka,alg 8,8,NOERROR,true
+edu,alg 13,13,NOERROR,true
+education,alg 8,8,NOERROR,true
+ee,alg 8,8,NOERROR,true
+eg,unsigned,,NOERROR,false
+email,alg 8,8,NOERROR,true
+emerck,alg 8,8,NOERROR,true
+energy,alg 8,8,NOERROR,true
+engineer,alg 8,8,NOERROR,true
+engineering,alg 8,8,NOERROR,true
+enterprises,alg 8,8,NOERROR,true
+epson,alg 8,8,NOERROR,true
+equipment,alg 8,8,NOERROR,true
+ericsson,alg 8,8,NOERROR,true
+erni,alg 10,10,NOERROR,true
+es,alg 8,8,NOERROR,true
+esq,alg 8,8,NOERROR,true
+estate,alg 8,8,NOERROR,true
+et,alg 8,8,NOERROR,true
+eu,alg 8,8,NOERROR,true
+eurovision,alg 10,10,NOERROR,true
+eus,alg 10,10,NOERROR,true
+events,alg 8,8,NOERROR,true
+exchange,alg 8,8,NOERROR,true
+expert,alg 8,8,NOERROR,true
+exposed,alg 8,8,NOERROR,true
+express,alg 8,8,NOERROR,true
+extraspace,alg 8,8,NOERROR,true
+fage,alg 8,8,NOERROR,true
+fail,alg 8,8,NOERROR,true
+fairwinds,alg 8,8,NOERROR,true
+faith,alg 8,8,NOERROR,true
+family,alg 8,8,NOERROR,true
+fan,alg 8,8,NOERROR,true
+fans,alg 8,8,NOERROR,true
+farm,alg 8,8,NOERROR,true
+farmers,alg 8,8,NOERROR,true
+fashion,alg 13,13,NOERROR,true
+fast,alg 8,8,NOERROR,true
+fedex,alg 8,8,NOERROR,true
+feedback,alg 13,13,NOERROR,true
+ferrari,alg 8,8,NOERROR,true
+ferrero,alg 8,8,NOERROR,true
+fi,alg 13,13,NOERROR,true
+fidelity,alg 8,8,NOERROR,true
+fido,alg 8,8,NOERROR,true
+film,alg 8,8,NOERROR,true
+final,alg 13,13,NOERROR,true
+finance,alg 8,8,NOERROR,true
+financial,alg 8,8,NOERROR,true
+fire,alg 8,8,NOERROR,true
+firestone,alg 8,8,NOERROR,true
+firmdale,alg 8,8,NOERROR,true
+fish,alg 8,8,NOERROR,true
+fishing,alg 13,13,NOERROR,true
+fit,alg 13,13,NOERROR,true
+fitness,alg 8,8,NOERROR,true
+fj,other: alg 15 (Ed25519),15,NOERROR,true
+flickr,alg 8,8,NOERROR,true
+flights,alg 8,8,NOERROR,true
+flir,alg 8,8,NOERROR,true
+florist,alg 8,8,NOERROR,true
+flowers,alg 13,13,NOERROR,true
+fly,alg 8,8,NOERROR,true
+fm,alg 8,8,NOERROR,true
+fo,alg 8,8,NOERROR,true
+foo,alg 8,8,NOERROR,true
+food,alg 13,13,NOERROR,true
+football,alg 8,8,NOERROR,true
+ford,alg 8,8,NOERROR,true
+forex,alg 8,8,NOERROR,true
+forsale,alg 8,8,NOERROR,true
+forum,alg 13,13,NOERROR,true
+foundation,alg 8,8,NOERROR,true
+fox,alg 8,8,NOERROR,true
+fr,alg 13,13,NOERROR,true
+free,alg 8,8,NOERROR,true
+fresenius,alg 8,8,NOERROR,true
+frl,alg 13,13,NOERROR,true
+frogans,alg 8,8,NOERROR,true
+frontier,alg 8,8,NOERROR,true
+ftr,alg 8,8,NOERROR,true
+fujitsu,alg 8,8,NOERROR,true
+fun,alg 13,13,NOERROR,true
+fund,alg 8,8,NOERROR,true
+furniture,alg 8,8,NOERROR,true
+futbol,alg 8,8,NOERROR,true
+fyi,alg 8,8,NOERROR,true
+ga,alg 13,13,NOERROR,true
+gal,alg 10,10,NOERROR,true
+gallery,alg 8,8,NOERROR,true
+gallo,alg 8,8,NOERROR,true
+gallup,alg 8,8,NOERROR,true
+game,alg 13,13,NOERROR,true
+games,alg 8,8,NOERROR,true
+gap,alg 8,8,NOERROR,true
+garden,alg 13,13,NOERROR,true
+gay,alg 13,13,NOERROR,true
+gb,unsigned,,NOERROR,false
+gbiz,alg 8,8,NOERROR,true
+gd,alg 5/7,7,NOERROR,true
+gdn,alg 8,8,NOERROR,true
+ge,alg 8,8,NOERROR,true
+gea,alg 8,8,NOERROR,true
+gent,alg 13,13,NOERROR,true
+genting,alg 8,8,NOERROR,true
+george,alg 8,8,NOERROR,true
+gf,alg 13,13,NOERROR,true
+gg,alg 8,8,NOERROR,true
+ggee,alg 8,8,NOERROR,true
+gh,unsigned,,NOERROR,false
+gi,alg 8,8,NOERROR,true
+gift,alg 13,13,NOERROR,true
+gifts,alg 8,8,NOERROR,true
+gives,alg 8,8,NOERROR,true
+giving,alg 8,8,NOERROR,true
+gl,alg 8,8,NOERROR,true
+glass,alg 8,8,NOERROR,true
+gle,alg 8,8,NOERROR,true
+global,alg 8,8,NOERROR,true
+globo,alg 13,13,NOERROR,true
+gm,unsigned,,NOERROR,false
+gmail,alg 8,8,NOERROR,true
+gmbh,alg 8,8,NOERROR,true
+gmo,alg 8,8,NOERROR,true
+gmx,alg 10,10,NOERROR,true
+gn,alg 8,8,NOERROR,true
+godaddy,alg 13,13,NOERROR,true
+gold,alg 8,8,NOERROR,true
+goldpoint,alg 8,8,NOERROR,true
+golf,alg 8,8,NOERROR,true
+goo,NXDOMAIN,,NXDOMAIN,true
+goodyear,alg 8,8,NOERROR,true
+goog,alg 8,8,NOERROR,true
+google,alg 8,8,NOERROR,true
+gop,alg 8,8,NOERROR,true
+got,alg 8,8,NOERROR,true
+gov,alg 13,13,NOERROR,true
+gp,unsigned,,NOERROR,false
+gq,unsigned,,NOERROR,false
+gr,alg 13,13,NOERROR,true
+grainger,alg 8,8,NOERROR,true
+graphics,alg 8,8,NOERROR,true
+gratis,alg 8,8,NOERROR,true
+green,alg 8,8,NOERROR,true
+gripe,alg 8,8,NOERROR,true
+grocery,alg 8,8,NOERROR,true
+group,alg 8,8,NOERROR,true
+gs,alg 8,8,NOERROR,true
+gt,unsigned,,NOERROR,false
+gu,unsigned,,NOERROR,false
+guardian,NXDOMAIN,,NXDOMAIN,true
+gucci,alg 8,8,NOERROR,true
+guge,alg 8,8,NOERROR,true
+guide,alg 8,8,NOERROR,true
+guitars,alg 13,13,NOERROR,true
+guru,alg 8,8,NOERROR,true
+gw,alg 10,10,NOERROR,true
+gy,alg 8,8,NOERROR,true
+hair,alg 8,8,NOERROR,true
+hamburg,alg 8,8,NOERROR,true
+hangout,alg 8,8,NOERROR,true
+haus,alg 8,8,NOERROR,true
+hbo,alg 8,8,NOERROR,true
+hdfc,alg 8,8,NOERROR,true
+hdfcbank,alg 8,8,NOERROR,true
+health,alg 13,13,NOERROR,true
+healthcare,alg 8,8,NOERROR,true
+help,alg 13,13,NOERROR,true
+helsinki,NXDOMAIN,,NXDOMAIN,true
+here,alg 8,8,NOERROR,true
+hermes,alg 8,8,NOERROR,true
+hiphop,alg 13,13,NOERROR,true
+hisamitsu,alg 8,8,NOERROR,true
+hitachi,alg 8,8,NOERROR,true
+hiv,alg 13,13,NOERROR,true
+hk,alg 8,8,NOERROR,true
+hkt,alg 8,8,NOERROR,true
+hm,unsigned,,NOERROR,false
+hn,alg 8,8,NOERROR,true
+hockey,alg 8,8,NOERROR,true
+holdings,alg 8,8,NOERROR,true
+holiday,alg 8,8,NOERROR,true
+homedepot,alg 8,8,NOERROR,true
+homegoods,alg 8,8,NOERROR,true
+homes,alg 8,8,NOERROR,true
+homesense,alg 8,8,NOERROR,true
+honda,alg 8,8,NOERROR,true
+horse,alg 13,13,NOERROR,true
+hospital,alg 8,8,NOERROR,true
+host,alg 13,13,NOERROR,true
+hosting,alg 13,13,NOERROR,true
+hot,alg 8,8,NOERROR,true
+hotels,alg 8,8,NOERROR,true
+hotmail,alg 8,8,NOERROR,true
+house,alg 8,8,NOERROR,true
+how,alg 8,8,NOERROR,true
+hr,alg 8,8,NOERROR,true
+hsbc,alg 8,8,NOERROR,true
+ht,alg 8,8,NOERROR,true
+hu,alg 8,8,NOERROR,true
+hughes,alg 8,8,NOERROR,true
+hyatt,alg 8,8,NOERROR,true
+hyundai,alg 8,8,NOERROR,true
+ibm,alg 8,8,NOERROR,true
+icbc,alg 8,8,NOERROR,true
+ice,alg 8,8,NOERROR,true
+icu,alg 8,8,NOERROR,true
+id,alg 8,8,NOERROR,true
+ie,alg 13,13,NOERROR,true
+ieee,alg 8,8,NOERROR,true
+ifm,alg 10,10,NOERROR,true
+ikano,alg 8,8,NOERROR,true
+il,alg 13,13,NOERROR,true
+im,unsigned,,NOERROR,false
+imamat,alg 8,8,NOERROR,true
+imdb,alg 8,8,NOERROR,true
+immo,alg 8,8,NOERROR,true
+immobilien,alg 8,8,NOERROR,true
+in,alg 13,13,NOERROR,true
+inc,alg 8,8,NOERROR,true
+industries,alg 8,8,NOERROR,true
+infiniti,alg 8,8,NOERROR,true
+info,alg 8,8,NOERROR,true
+ing,alg 8,8,NOERROR,true
+ink,alg 13,13,NOERROR,true
+institute,alg 8,8,NOERROR,true
+insurance,alg 13,13,NOERROR,true
+insure,alg 8,8,NOERROR,true
+int,alg 13,13,NOERROR,true
+international,alg 8,8,NOERROR,true
+intuit,alg 8,8,NOERROR,true
+investments,alg 8,8,NOERROR,true
+io,alg 8,8,NOERROR,true
+ipiranga,alg 8,8,NOERROR,true
+iq,signed but not validating,13,NOERROR,false
+ir,alg 13,13,NOERROR,true
+irish,alg 8,8,NOERROR,true
+is,alg 13,13,NOERROR,true
+ismaili,alg 8,8,NOERROR,true
+ist,alg 8,8,NOERROR,true
+istanbul,alg 8,8,NOERROR,true
+it,alg 13,13,NOERROR,true
+itau,alg 8,8,NOERROR,true
+itv,alg 8,8,NOERROR,true
+jaguar,alg 8,8,NOERROR,true
+java,alg 8,8,NOERROR,true
+jcb,alg 8,8,NOERROR,true
+je,alg 8,8,NOERROR,true
+jeep,alg 8,8,NOERROR,true
+jetzt,alg 8,8,NOERROR,true
+jewelry,alg 8,8,NOERROR,true
+jio,alg 8,8,NOERROR,true
+jll,alg 8,8,NOERROR,true
+jmp,alg 8,8,NOERROR,true
+jnj,alg 8,8,NOERROR,true
+jo,unsigned,,NOERROR,false
+jobs,alg 8,8,NOERROR,true
+joburg,other: alg 8 + alg 13,8+13,NOERROR,true
+jot,alg 8,8,NOERROR,true
+joy,alg 8,8,NOERROR,true
+jp,alg 8,8,NOERROR,true
+jpmorgan,alg 8,8,NOERROR,true
+jprs,alg 8,8,NOERROR,true
+juegos,alg 13,13,NOERROR,true
+juniper,NXDOMAIN,,NXDOMAIN,true
+kaufen,alg 8,8,NOERROR,true
+kddi,alg 8,8,NOERROR,true
+ke,alg 8,8,NOERROR,true
+kerryhotels,alg 8,8,NOERROR,true
+kerrylogistics,NXDOMAIN,,NXDOMAIN,true
+kerryproperties,alg 8,8,NOERROR,true
+kfh,alg 13,13,NOERROR,true
+kg,alg 8,8,NOERROR,true
+ki,alg 8,8,NOERROR,true
+kia,alg 8,8,NOERROR,true
+kids,alg 8,8,NOERROR,true
+kim,alg 8,8,NOERROR,true
+kindle,alg 8,8,NOERROR,true
+kitchen,alg 8,8,NOERROR,true
+kiwi,alg 8,8,NOERROR,true
+km,unsigned,,NOERROR,false
+kn,unsigned,,NOERROR,false
+koeln,other: alg 8 + alg 13,8+13,NOERROR,true
+komatsu,alg 8,8,NOERROR,true
+kosher,alg 8,8,NOERROR,true
+kp,unsigned,,NOERROR,false
+kpmg,alg 8,8,NOERROR,true
+kpn,alg 13,13,NOERROR,true
+kr,alg 13,13,NOERROR,true
+krd,alg 8,8,NOERROR,true
+kred,alg 8,8,NOERROR,true
+kuokgroup,alg 8,8,NOERROR,true
+kw,alg 8,8,NOERROR,true
+ky,alg 13,13,NOERROR,true
+kyoto,alg 8,8,NOERROR,true
+kz,alg 13,13,NOERROR,true
+la,alg 5/7,7,NOERROR,true
+lacaixa,alg 10,10,NOERROR,true
+lamborghini,alg 8,8,NOERROR,true
+lamer,alg 8,8,NOERROR,true
+lancaster,NXDOMAIN,,NXDOMAIN,true
+land,alg 8,8,NOERROR,true
+landrover,alg 8,8,NOERROR,true
+lanxess,alg 8,8,NOERROR,true
+lasalle,alg 8,8,NOERROR,true
+lat,alg 8,8,NOERROR,true
+latino,alg 13,13,NOERROR,true
+latrobe,alg 8,8,NOERROR,true
+law,alg 13,13,NOERROR,true
+lawyer,alg 8,8,NOERROR,true
+lb,alg 8,8,NOERROR,true
+lc,alg 8,8,NOERROR,true
+lds,alg 8,8,NOERROR,true
+lease,alg 8,8,NOERROR,true
+leclerc,alg 13,13,NOERROR,true
+lefrak,alg 8,8,NOERROR,true
+legal,alg 8,8,NOERROR,true
+lego,alg 8,8,NOERROR,true
+lexus,alg 8,8,NOERROR,true
+lgbt,alg 8,8,NOERROR,true
+li,alg 13,13,NOERROR,true
+lidl,alg 13,13,NOERROR,true
+life,alg 8,8,NOERROR,true
+lifeinsurance,alg 8,8,NOERROR,true
+lifestyle,alg 13,13,NOERROR,true
+lighting,alg 8,8,NOERROR,true
+like,alg 8,8,NOERROR,true
+lilly,alg 8,8,NOERROR,true
+limited,alg 8,8,NOERROR,true
+limo,alg 8,8,NOERROR,true
+lincoln,alg 8,8,NOERROR,true
+link,alg 13,13,NOERROR,true
+lipsy,NXDOMAIN,,NXDOMAIN,true
+live,alg 8,8,NOERROR,true
+living,alg 13,13,NOERROR,true
+lk,alg 13,13,NOERROR,true
+llc,alg 8,8,NOERROR,true
+llp,alg 13,13,NOERROR,true
+loan,alg 8,8,NOERROR,true
+loans,alg 8,8,NOERROR,true
+locker,alg 13,13,NOERROR,true
+locus,alg 8,8,NOERROR,true
+lol,alg 13,13,NOERROR,true
+london,alg 8,8,NOERROR,true
+lotte,alg 8,8,NOERROR,true
+lotto,alg 8,8,NOERROR,true
+love,alg 13,13,NOERROR,true
+lpl,alg 13,13,NOERROR,true
+lplfinancial,alg 13,13,NOERROR,true
+lr,alg 8,8,NOERROR,true
+ls,alg 8,8,NOERROR,true
+lt,alg 13,13,NOERROR,true
+ltd,alg 8,8,NOERROR,true
+ltda,alg 8,8,NOERROR,true
+lu,alg 8,8,NOERROR,true
+lundbeck,alg 8,8,NOERROR,true
+luxe,alg 13,13,NOERROR,true
+luxury,alg 8,8,NOERROR,true
+lv,alg 8,8,NOERROR,true
+ly,alg 8,8,NOERROR,true
+ma,alg 8,8,NOERROR,true
+madrid,alg 10,10,NOERROR,true
+maif,alg 8,8,NOERROR,true
+maison,alg 8,8,NOERROR,true
+makeup,alg 8,8,NOERROR,true
+man,alg 10,10,NOERROR,true
+management,alg 8,8,NOERROR,true
+mango,alg 10,10,NOERROR,true
+map,alg 8,8,NOERROR,true
+market,alg 8,8,NOERROR,true
+marketing,alg 8,8,NOERROR,true
+markets,alg 8,8,NOERROR,true
+marriott,alg 8,8,NOERROR,true
+marshalls,alg 8,8,NOERROR,true
+mattel,alg 8,8,NOERROR,true
+mba,alg 8,8,NOERROR,true
+mc,alg 8,8,NOERROR,true
+mckinsey,alg 8,8,NOERROR,true
+md,other: alg 14 (ECDSA P-384),14,NOERROR,true
+me,alg 8,8,NOERROR,true
+med,alg 8,8,NOERROR,true
+media,alg 8,8,NOERROR,true
+meet,alg 8,8,NOERROR,true
+melbourne,alg 13,13,NOERROR,true
+meme,alg 8,8,NOERROR,true
+memorial,alg 8,8,NOERROR,true
+men,alg 8,8,NOERROR,true
+menu,alg 8,8,NOERROR,true
+merckmsd,alg 8,8,NOERROR,true
+mg,alg 8,8,NOERROR,true
+mh,unsigned,,NOERROR,false
+miami,alg 13,13,NOERROR,true
+microsoft,alg 8,8,NOERROR,true
+mil,alg 8,8,NOERROR,true
+mini,alg 8,8,NOERROR,true
+mint,alg 8,8,NOERROR,true
+mit,alg 8,8,NOERROR,true
+mitsubishi,alg 8,8,NOERROR,true
+mk,unsigned,,NOERROR,false
+ml,other: alg 15 (Ed25519),15,NOERROR,true
+mlb,alg 8,8,NOERROR,true
+mls,alg 8,8,NOERROR,true
+mma,alg 13,13,NOERROR,true
+mn,alg 8,8,NOERROR,true
+mo,unsigned,,NOERROR,false
+mobi,alg 8,8,NOERROR,true
+mobile,alg 13,13,NOERROR,true
+moda,alg 8,8,NOERROR,true
+moe,alg 8,8,NOERROR,true
+moi,alg 8,8,NOERROR,true
+mom,alg 13,13,NOERROR,true
+monash,alg 8,8,NOERROR,true
+money,alg 8,8,NOERROR,true
+monster,alg 13,13,NOERROR,true
+mormon,alg 8,8,NOERROR,true
+mortgage,alg 8,8,NOERROR,true
+moscow,alg 8,8,NOERROR,true
+moto,alg 8,8,NOERROR,true
+motorcycles,alg 8,8,NOERROR,true
+mov,alg 8,8,NOERROR,true
+movie,alg 8,8,NOERROR,true
+mp,unsigned,,NOERROR,false
+mq,alg 13,13,NOERROR,true
+mr,alg 8,8,NOERROR,true
+ms,alg 8,8,NOERROR,true
+msd,alg 8,8,NOERROR,true
+mt,unsigned,,NOERROR,false
+mtn,alg 8,8,NOERROR,true
+mtr,alg 8,8,NOERROR,true
+mu,alg 8,8,NOERROR,true
+museum,alg 13,13,NOERROR,true
+music,alg 13,13,NOERROR,true
+mv,unsigned,,NOERROR,false
+mw,unsigned,,NOERROR,false
+mx,alg 8,8,NOERROR,true
+my,alg 13,13,NOERROR,true
+mz,unsigned,,NOERROR,false
+na,alg 8,8,NOERROR,true
+nab,alg 8,8,NOERROR,true
+nagoya,alg 8,8,NOERROR,true
+name,alg 13,13,NOERROR,true
+natura,NXDOMAIN,,NXDOMAIN,true
+navy,alg 8,8,NOERROR,true
+nba,alg 8,8,NOERROR,true
+nc,alg 8,8,NOERROR,true
+ne,unsigned,,NOERROR,false
+nec,alg 8,8,NOERROR,true
+net,alg 13,13,NOERROR,true
+netbank,alg 8,8,NOERROR,true
+netflix,alg 8,8,NOERROR,true
+network,alg 8,8,NOERROR,true
+neustar,alg 13,13,NOERROR,true
+new,alg 8,8,NOERROR,true
+news,alg 8,8,NOERROR,true
+next,alg 8,8,NOERROR,true
+nextdirect,alg 8,8,NOERROR,true
+nexus,alg 8,8,NOERROR,true
+nf,alg 8,8,NOERROR,true
+nfl,alg 8,8,NOERROR,true
+ng,alg 13,13,NOERROR,true
+ngo,alg 8,8,NOERROR,true
+nhk,alg 8,8,NOERROR,true
+ni,signed but not validating,13,NOERROR,false
+nico,alg 8,8,NOERROR,true
+nike,alg 8,8,NOERROR,true
+nikon,alg 8,8,NOERROR,true
+ninja,alg 8,8,NOERROR,true
+nissan,alg 8,8,NOERROR,true
+nissay,alg 8,8,NOERROR,true
+nl,alg 13,13,NOERROR,true
+no,alg 13,13,NOERROR,true
+nokia,alg 8,8,NOERROR,true
+norton,alg 8,8,NOERROR,true
+now,alg 8,8,NOERROR,true
+nowruz,alg 8,8,NOERROR,true
+nowtv,alg 8,8,NOERROR,true
+nr,unsigned,,NOERROR,false
+nra,alg 8,8,NOERROR,true
+nrw,alg 10,10,NOERROR,true
+ntt,alg 8,8,NOERROR,true
+nu,alg 13,13,NOERROR,true
+nyc,alg 13,13,NOERROR,true
+nz,alg 8,8,NOERROR,true
+obi,alg 8,8,NOERROR,true
+observer,alg 13,13,NOERROR,true
+office,alg 8,8,NOERROR,true
+okinawa,alg 8,8,NOERROR,true
+olayan,alg 8,8,NOERROR,true
+olayangroup,alg 8,8,NOERROR,true
+oldnavy,NXDOMAIN,,NXDOMAIN,true
+ollo,alg 13,13,NOERROR,true
+om,signed but not validating,8,NOERROR,false
+omega,alg 8,8,NOERROR,true
+one,alg 8,8,NOERROR,true
+ong,alg 8,8,NOERROR,true
+onion,unsigned,,NOERROR,false
+onl,alg 8,8,NOERROR,true
+online,alg 13,13,NOERROR,true
+ooo,alg 8,8,NOERROR,true
+open,alg 8,8,NOERROR,true
+oracle,alg 8,8,NOERROR,true
+orange,alg 8,8,NOERROR,true
+org,alg 8,8,NOERROR,true
+organic,alg 8,8,NOERROR,true
+origins,alg 8,8,NOERROR,true
+osaka,alg 8,8,NOERROR,true
+otsuka,alg 8,8,NOERROR,true
+ott,alg 13,13,NOERROR,true
+ovh,alg 13,13,NOERROR,true
+pa,unsigned,,NOERROR,false
+page,alg 8,8,NOERROR,true
+panasonic,alg 8,8,NOERROR,true
+paris,alg 13,13,NOERROR,true
+pars,alg 8,8,NOERROR,true
+partners,alg 8,8,NOERROR,true
+parts,alg 8,8,NOERROR,true
+party,alg 8,8,NOERROR,true
+pay,alg 8,8,NOERROR,true
+pccw,alg 8,8,NOERROR,true
+pe,alg 8,8,NOERROR,true
+pet,alg 8,8,NOERROR,true
+pf,unsigned,,NOERROR,false
+pfizer,alg 8,8,NOERROR,true
+ph,alg 13,13,NOERROR,true
+pharmacy,alg 8,8,NOERROR,true
+phd,alg 8,8,NOERROR,true
+philips,alg 8,8,NOERROR,true
+phone,alg 13,13,NOERROR,true
+photo,alg 13,13,NOERROR,true
+photography,alg 8,8,NOERROR,true
+photos,alg 8,8,NOERROR,true
+physio,alg 8,8,NOERROR,true
+pics,alg 13,13,NOERROR,true
+pictet,alg 8,8,NOERROR,true
+pictures,alg 8,8,NOERROR,true
+pid,alg 13,13,NOERROR,true
+pin,alg 8,8,NOERROR,true
+ping,alg 8,8,NOERROR,true
+pink,alg 8,8,NOERROR,true
+pioneer,alg 8,8,NOERROR,true
+pizza,alg 8,8,NOERROR,true
+pk,alg 13,13,NOERROR,true
+pl,alg 8,8,NOERROR,true
+place,alg 8,8,NOERROR,true
+play,alg 8,8,NOERROR,true
+playstation,alg 8,8,NOERROR,true
+plumbing,alg 8,8,NOERROR,true
+plus,alg 8,8,NOERROR,true
+pm,alg 13,13,NOERROR,true
+pn,signed but not validating,13,NOERROR,false
+pnc,alg 8,8,NOERROR,true
+pohl,alg 8,8,NOERROR,true
+poker,alg 8,8,NOERROR,true
+politie,alg 13,13,NOERROR,true
+porn,alg 13,13,NOERROR,true
+post,alg 8,8,NOERROR,true
+pr,alg 8,8,NOERROR,true
+pramerica,NXDOMAIN,,NXDOMAIN,true
+praxi,alg 8,8,NOERROR,true
+press,alg 13,13,NOERROR,true
+prime,alg 8,8,NOERROR,true
+pro,alg 8,8,NOERROR,true
+prod,alg 8,8,NOERROR,true
+productions,alg 8,8,NOERROR,true
+prof,alg 8,8,NOERROR,true
+progressive,alg 8,8,NOERROR,true
+promo,alg 8,8,NOERROR,true
+properties,alg 8,8,NOERROR,true
+property,alg 13,13,NOERROR,true
+protection,alg 8,8,NOERROR,true
+pru,alg 8,8,NOERROR,true
+prudential,alg 8,8,NOERROR,true
+ps,unsigned,,NOERROR,false
+pt,alg 13,13,NOERROR,true
+pub,alg 8,8,NOERROR,true
+pw,alg 13,13,NOERROR,true
+pwc,alg 8,8,NOERROR,true
+py,alg 13,13,NOERROR,true
+qa,unsigned,,NOERROR,false
+qpon,alg 8,8,NOERROR,true
+quebec,alg 10,10,NOERROR,true
+quest,alg 8,8,NOERROR,true
+racing,alg 8,8,NOERROR,true
+radio,alg 10,10,NOERROR,true
+re,alg 13,13,NOERROR,true
+read,alg 8,8,NOERROR,true
+realestate,alg 8,8,NOERROR,true
+realtor,alg 8,8,NOERROR,true
+realty,alg 13,13,NOERROR,true
+recipes,alg 8,8,NOERROR,true
+red,alg 8,8,NOERROR,true
+redstone,NXDOMAIN,,NXDOMAIN,true
+redumbrella,alg 8,8,NOERROR,true
+rehab,alg 8,8,NOERROR,true
+reise,alg 8,8,NOERROR,true
+reisen,alg 8,8,NOERROR,true
+reit,alg 8,8,NOERROR,true
+reliance,alg 8,8,NOERROR,true
+ren,alg 13,13,NOERROR,true
+rent,alg 8,8,NOERROR,true
+rentals,alg 8,8,NOERROR,true
+repair,alg 8,8,NOERROR,true
+report,alg 8,8,NOERROR,true
+republican,alg 8,8,NOERROR,true
+rest,alg 13,13,NOERROR,true
+restaurant,alg 8,8,NOERROR,true
+review,alg 8,8,NOERROR,true
+reviews,alg 8,8,NOERROR,true
+rexroth,alg 8,8,NOERROR,true
+rich,alg 8,8,NOERROR,true
+richardli,alg 8,8,NOERROR,true
+ricoh,alg 8,8,NOERROR,true
+ril,alg 8,8,NOERROR,true
+rio,alg 13,13,NOERROR,true
+rip,alg 8,8,NOERROR,true
+ro,alg 8,8,NOERROR,true
+rocks,alg 8,8,NOERROR,true
+rodeo,alg 13,13,NOERROR,true
+rogers,alg 8,8,NOERROR,true
+room,alg 8,8,NOERROR,true
+rs,alg 13,13,NOERROR,true
+rsvp,alg 8,8,NOERROR,true
+ru,alg 8,8,NOERROR,true
+rugby,alg 8,8,NOERROR,true
+ruhr,alg 13,13,NOERROR,true
+run,alg 8,8,NOERROR,true
+rw,alg 8,8,NOERROR,true
+rwe,alg 8,8,NOERROR,true
+ryukyu,alg 8,8,NOERROR,true
+sa,alg 8,8,NOERROR,true
+saarland,alg 8,8,NOERROR,true
+safe,alg 8,8,NOERROR,true
+safety,alg 8,8,NOERROR,true
+sakura,alg 8,8,NOERROR,true
+sale,alg 8,8,NOERROR,true
+salon,alg 8,8,NOERROR,true
+samsclub,alg 8,8,NOERROR,true
+samsung,alg 8,8,NOERROR,true
+sandvik,alg 8,8,NOERROR,true
+sandvikcoromant,alg 8,8,NOERROR,true
+sanofi,alg 8,8,NOERROR,true
+sap,alg 10,10,NOERROR,true
+sarl,alg 8,8,NOERROR,true
+sas,alg 8,8,NOERROR,true
+save,alg 8,8,NOERROR,true
+saxo,alg 8,8,NOERROR,true
+sb,alg 8,8,NOERROR,true
+sbi,alg 8,8,NOERROR,true
+sbs,alg 8,8,NOERROR,true
+sc,alg 8,8,NOERROR,true
+scb,alg 8,8,NOERROR,true
+schaeffler,alg 8,8,NOERROR,true
+schmidt,alg 8,8,NOERROR,true
+scholarships,alg 8,8,NOERROR,true
+school,alg 8,8,NOERROR,true
+schule,alg 8,8,NOERROR,true
+schwarz,alg 13,13,NOERROR,true
+science,alg 8,8,NOERROR,true
+scot,alg 10,10,NOERROR,true
+sd,unsigned,,NOERROR,false
+se,alg 8,8,NOERROR,true
+search,alg 8,8,NOERROR,true
+seat,alg 10,10,NOERROR,true
+secure,alg 8,8,NOERROR,true
+security,alg 8,8,NOERROR,true
+seek,alg 8,8,NOERROR,true
+select,alg 13,13,NOERROR,true
+sener,alg 8,8,NOERROR,true
+services,alg 8,8,NOERROR,true
+seven,alg 8,8,NOERROR,true
+sew,alg 8,8,NOERROR,true
+sex,alg 13,13,NOERROR,true
+sexy,alg 13,13,NOERROR,true
+sfr,alg 13,13,NOERROR,true
+sg,alg 8,8,NOERROR,true
+sh,alg 8,8,NOERROR,true
+shangrila,alg 8,8,NOERROR,true
+sharp,alg 8,8,NOERROR,true
+shaw,NXDOMAIN,,NXDOMAIN,true
+shell,alg 8,8,NOERROR,true
+shia,alg 8,8,NOERROR,true
+shiksha,alg 8,8,NOERROR,true
+shoes,alg 8,8,NOERROR,true
+shop,alg 8,8,NOERROR,true
+shopping,alg 8,8,NOERROR,true
+shouji,alg 8,8,NOERROR,true
+show,alg 8,8,NOERROR,true
+si,alg 13,13,NOERROR,true
+silk,alg 8,8,NOERROR,true
+sina,alg 8,8,NOERROR,true
+singles,alg 8,8,NOERROR,true
+site,alg 13,13,NOERROR,true
+sj,alg 13,13,NOERROR,true
+sk,alg 13,13,NOERROR,true
+ski,alg 8,8,NOERROR,true
+skin,alg 8,8,NOERROR,true
+sky,alg 8,8,NOERROR,true
+skype,alg 8,8,NOERROR,true
+sl,unsigned,,NOERROR,false
+sling,alg 13,13,NOERROR,true
+sm,unsigned,,NOERROR,false
+smart,alg 8,8,NOERROR,true
+smile,alg 8,8,NOERROR,true
+sn,alg 13,13,NOERROR,true
+sncf,alg 13,13,NOERROR,true
+so,signed but not validating,8,NOERROR,false
+soccer,alg 8,8,NOERROR,true
+social,alg 8,8,NOERROR,true
+softbank,alg 8,8,NOERROR,true
+software,alg 8,8,NOERROR,true
+sohu,alg 8,8,NOERROR,true
+solar,alg 8,8,NOERROR,true
+solutions,alg 8,8,NOERROR,true
+song,alg 8,8,NOERROR,true
+sony,alg 8,8,NOERROR,true
+soy,alg 8,8,NOERROR,true
+spa,alg 8,8,NOERROR,true
+space,alg 13,13,NOERROR,true
+sport,alg 10,10,NOERROR,true
+spot,alg 8,8,NOERROR,true
+sr,alg 13,13,NOERROR,true
+srl,alg 8,8,NOERROR,true
+ss,alg 8,8,NOERROR,true
+st,unsigned,,NOERROR,false
+stada,alg 8,8,NOERROR,true
+staples,alg 8,8,NOERROR,true
+star,alg 8,8,NOERROR,true
+statebank,alg 8,8,NOERROR,true
+statefarm,alg 8,8,NOERROR,true
+stc,alg 8,8,NOERROR,true
+stcgroup,alg 8,8,NOERROR,true
+stockholm,alg 8,8,NOERROR,true
+storage,alg 13,13,NOERROR,true
+store,alg 13,13,NOERROR,true
+stream,alg 8,8,NOERROR,true
+studio,alg 8,8,NOERROR,true
+study,alg 13,13,NOERROR,true
+style,alg 8,8,NOERROR,true
+su,alg 8,8,NOERROR,true
+sucks,alg 8,8,NOERROR,true
+supplies,alg 8,8,NOERROR,true
+supply,alg 8,8,NOERROR,true
+support,alg 8,8,NOERROR,true
+surf,alg 13,13,NOERROR,true
+surgery,alg 8,8,NOERROR,true
+suzuki,alg 8,8,NOERROR,true
+sv,unsigned,,NOERROR,false
+swatch,alg 8,8,NOERROR,true
+swiss,alg 10,10,NOERROR,true
+sx,alg 8,8,NOERROR,true
+sy,unsigned,,NOERROR,false
+sydney,alg 13,13,NOERROR,true
+systems,alg 8,8,NOERROR,true
+sz,unsigned,,NOERROR,false
+tab,alg 8,8,NOERROR,true
+taipei,alg 8,8,NOERROR,true
+talk,alg 8,8,NOERROR,true
+taobao,alg 8,8,NOERROR,true
+target,alg 8,8,NOERROR,true
+tatamotors,alg 8,8,NOERROR,true
+tatar,alg 8,8,NOERROR,true
+tattoo,alg 13,13,NOERROR,true
+tax,alg 8,8,NOERROR,true
+taxi,alg 8,8,NOERROR,true
+tc,alg 13,13,NOERROR,true
+tci,alg 8,8,NOERROR,true
+td,signed but not validating,8,NOERROR,false
+tdk,alg 8,8,NOERROR,true
+team,alg 8,8,NOERROR,true
+tech,alg 13,13,NOERROR,true
+technology,alg 8,8,NOERROR,true
+tel,alg 8,8,NOERROR,true
+temasek,alg 8,8,NOERROR,true
+tennis,alg 8,8,NOERROR,true
+teva,alg 8,8,NOERROR,true
+tf,alg 13,13,NOERROR,true
+tg,unsigned,,NOERROR,false
+th,alg 8,8,NOERROR,true
+thd,alg 8,8,NOERROR,true
+theater,alg 8,8,NOERROR,true
+theatre,alg 8,8,NOERROR,true
+tiaa,alg 8,8,NOERROR,true
+tickets,alg 8,8,NOERROR,true
+tienda,alg 8,8,NOERROR,true
+tips,alg 8,8,NOERROR,true
+tires,alg 8,8,NOERROR,true
+tirol,other: alg 8 + alg 13,8+13,NOERROR,true
+tj,unsigned,,NOERROR,false
+tjmaxx,alg 8,8,NOERROR,true
+tjx,alg 8,8,NOERROR,true
+tk,unsigned,,NOERROR,false
+tkmaxx,alg 8,8,NOERROR,true
+tl,alg 8,8,NOERROR,true
+tm,alg 8,8,NOERROR,true
+tmall,alg 8,8,NOERROR,true
+tn,alg 8,8,NOERROR,true
+to,signed but not validating,13,NOERROR,false
+today,alg 8,8,NOERROR,true
+tokyo,alg 8,8,NOERROR,true
+tools,alg 8,8,NOERROR,true
+top,alg 13,13,NOERROR,true
+toray,alg 8,8,NOERROR,true
+toshiba,alg 8,8,NOERROR,true
+total,alg 13,13,NOERROR,true
+tours,alg 8,8,NOERROR,true
+town,alg 8,8,NOERROR,true
+toyota,alg 8,8,NOERROR,true
+toys,alg 8,8,NOERROR,true
+tr,alg 13,13,NOERROR,true
+trade,alg 8,8,NOERROR,true
+trading,alg 8,8,NOERROR,true
+training,alg 8,8,NOERROR,true
+travel,alg 8,8,NOERROR,true
+travelers,alg 8,8,NOERROR,true
+travelersinsurance,alg 8,8,NOERROR,true
+trust,alg 13,13,NOERROR,true
+trv,alg 8,8,NOERROR,true
+tt,alg 8,8,NOERROR,true
+tube,alg 8,8,NOERROR,true
+tui,alg 8,8,NOERROR,true
+tunes,alg 8,8,NOERROR,true
+tushu,alg 8,8,NOERROR,true
+tv,alg 8,8,NOERROR,true
+tvs,alg 8,8,NOERROR,true
+tw,alg 13,13,NOERROR,true
+tz,alg 13,13,NOERROR,true
+ua,alg 13,13,NOERROR,true
+ubank,alg 8,8,NOERROR,true
+ubs,alg 8,8,NOERROR,true
+ug,alg 8,8,NOERROR,true
+uk,alg 8,8,NOERROR,true
+unicom,alg 8,8,NOERROR,true
+university,alg 8,8,NOERROR,true
+uno,alg 13,13,NOERROR,true
+uol,alg 13,13,NOERROR,true
+ups,alg 8,8,NOERROR,true
+us,alg 8,8,NOERROR,true
+uy,alg 8,8,NOERROR,true
+uz,alg 8,8,NOERROR,true
+va,unsigned,,NOERROR,false
+vacations,alg 8,8,NOERROR,true
+vana,alg 13,13,NOERROR,true
+vanguard,alg 8,8,NOERROR,true
+vc,alg 8,8,NOERROR,true
+ve,alg 8,8,NOERROR,true
+vegas,alg 8,8,NOERROR,true
+ventures,alg 8,8,NOERROR,true
+verisign,alg 13,13,NOERROR,true
+versicherung,alg 8,8,NOERROR,true
+vet,alg 8,8,NOERROR,true
+vg,signed but not validating,13,NOERROR,false
+vi,unsigned,,NOERROR,false
+viajes,alg 8,8,NOERROR,true
+video,alg 8,8,NOERROR,true
+vig,alg 8,8,NOERROR,true
+viking,alg 8,8,NOERROR,true
+villas,alg 8,8,NOERROR,true
+vin,alg 8,8,NOERROR,true
+vip,alg 13,13,NOERROR,true
+virgin,alg 8,8,NOERROR,true
+visa,alg 8,8,NOERROR,true
+vision,alg 8,8,NOERROR,true
+viva,alg 8,8,NOERROR,true
+vivo,alg 8,8,NOERROR,true
+vlaanderen,alg 13,13,NOERROR,true
+vn,alg 8,8,NOERROR,true
+vodka,alg 13,13,NOERROR,true
+volvo,alg 8,8,NOERROR,true
+vote,alg 8,8,NOERROR,true
+voting,alg 8,8,NOERROR,true
+voto,alg 8,8,NOERROR,true
+voyage,alg 8,8,NOERROR,true
+vu,alg 10,10,NOERROR,true
+wales,alg 8,8,NOERROR,true
+walmart,alg 8,8,NOERROR,true
+walter,alg 8,8,NOERROR,true
+wang,alg 8,8,NOERROR,true
+wanggou,alg 8,8,NOERROR,true
+watch,alg 8,8,NOERROR,true
+watches,alg 8,8,NOERROR,true
+weather,alg 8,8,NOERROR,true
+weatherchannel,alg 8,8,NOERROR,true
+webcam,alg 8,8,NOERROR,true
+weber,alg 8,8,NOERROR,true
+website,alg 13,13,NOERROR,true
+wed,alg 8,8,NOERROR,true
+wedding,alg 13,13,NOERROR,true
+weibo,alg 8,8,NOERROR,true
+weir,alg 8,8,NOERROR,true
+wf,alg 13,13,NOERROR,true
+whoswho,alg 8,8,NOERROR,true
+wien,other: alg 8 + alg 13,8+13,NOERROR,true
+wiki,alg 13,13,NOERROR,true
+williamhill,alg 8,8,NOERROR,true
+win,alg 8,8,NOERROR,true
+windows,alg 8,8,NOERROR,true
+wine,alg 8,8,NOERROR,true
+winners,alg 8,8,NOERROR,true
+wme,alg 8,8,NOERROR,true
+wolterskluwer,NXDOMAIN,,NXDOMAIN,true
+woodside,alg 8,8,NOERROR,true
+work,alg 13,13,NOERROR,true
+works,alg 8,8,NOERROR,true
+world,alg 8,8,NOERROR,true
+wow,alg 8,8,NOERROR,true
+ws,alg 8,8,NOERROR,true
+wtc,alg 8,8,NOERROR,true
+wtf,alg 8,8,NOERROR,true
+xbox,alg 8,8,NOERROR,true
+xerox,alg 8,8,NOERROR,true
+xfinity,NXDOMAIN,,NXDOMAIN,true
+xihuan,NXDOMAIN,,NXDOMAIN,true
+xin,alg 8,8,NOERROR,true
+xxx,alg 13,13,NOERROR,true
+xyz,alg 8,8,NOERROR,true
+yachts,alg 8,8,NOERROR,true
+yahoo,alg 8,8,NOERROR,true
+yamaxun,alg 8,8,NOERROR,true
+yandex,alg 13,13,NOERROR,true
+ye,unsigned,,NOERROR,false
+yodobashi,alg 8,8,NOERROR,true
+yoga,alg 13,13,NOERROR,true
+yokohama,alg 8,8,NOERROR,true
+you,alg 8,8,NOERROR,true
+youtube,alg 8,8,NOERROR,true
+yt,alg 13,13,NOERROR,true
+yun,alg 8,8,NOERROR,true
+zappos,alg 8,8,NOERROR,true
+zara,alg 8,8,NOERROR,true
+zero,alg 8,8,NOERROR,true
+zip,alg 8,8,NOERROR,true
+zm,alg 8,8,NOERROR,true
+zone,alg 8,8,NOERROR,true
+zuerich,alg 8,8,NOERROR,true
+zw,unsigned,,NOERROR,false

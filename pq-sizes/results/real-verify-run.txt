@@ -7,7 +7,7 @@ Logs:
 
 [PASS] test_chain_kskzsk_real() (gas: 23514200)
 Logs:
-  chain-ksk-zsk: RRsets=6 calldata=24068 execGas(real verify)=10444553
+  chain-ksk-zsk: RRsets=6 calldata=24068 execGas(real verify)=10444527
 
 [PASS] test_draft_real() (gas: 8500104)
 Logs:
@@ -17,6 +17,43 @@ Logs:
 Logs:
   one verify() of the draft MX RRSIG, direct: gas=1271526
 
-Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 37.93ms (72.59ms CPU time)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 40.91ms (78.68ms CPU time)
 
-Ran 1 test suite in 95.90ms (37.93ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)
+Ran 6 tests for test/PqSizesBreakdown.t.sol:PqSizesBreakdownTest
+[PASS] test_breakdown_csk() (gas: 158351551)
+Logs:
+  csk n=1 signedData=1346 realCum=1722619 stubCum=75406 verifyInOracle=1647213 oracleOwn=75406 directVerify=1633941
+  csk n=2 signedData=71 realCum=3012349 stubCum=116302 verifyInOracle=1248834 oracleOwn=40896 directVerify=1259699
+  csk n=3 signedData=1356 realCum=4730730 stubCum=193800 verifyInOracle=1640883 oracleOwn=77498 directVerify=1635111
+  csk n=4 signedData=84 realCum=6033871 stubCum=239265 verifyInOracle=1257676 oracleOwn=45465 directVerify=1261041
+  csk n=5 signedData=1372 realCum=7755492 stubCum=322059 verifyInOracle=1638827 oracleOwn=82794 directVerify=1633055
+  csk n=6 signedData=106 realCum=9063186 stubCum=372226 verifyInOracle=1257527 oracleOwn=50167 directVerify=1260889
+
+[PASS] test_breakdown_kskzsk() (gas: 215221695)
+Logs:
+  ksk-zsk n=1 signedData=2673 realCum=2167078 stubCum=103743 verifyInOracle=2063335 oracleOwn=103743 directVerify=2049916
+  ksk-zsk n=2 signedData=71 realCum=3460557 stubCum=144332 verifyInOracle=1252890 oracleOwn=40589 directVerify=1261755
+  ksk-zsk n=3 signedData=2688 realCum=5621496 stubCum=252559 verifyInOracle=2052712 oracleOwn=108227 directVerify=2048793
+  ksk-zsk n=4 signedData=84 realCum=6926046 stubCum=297757 verifyInOracle=1259352 oracleOwn=45198 directVerify=1260717
+  ksk-zsk n=5 signedData=2712 realCum=9094706 stubCum=413609 verifyInOracle=2052808 oracleOwn=115852 directVerify=2048885
+  ksk-zsk n=6 signedData=106 realCum=10406369 stubCum=463550 verifyInOracle=1261722 oracleOwn=49941 directVerify=1263084
+
+[PASS] test_chain_csk_real() (gas: 20745693)
+Logs:
+  chain-csk: RRsets=6 calldata=20100 execGas(real verify)=9089069
+
+[PASS] test_chain_kskzsk_real() (gas: 23514178)
+Logs:
+  chain-ksk-zsk: RRsets=6 calldata=24068 execGas(real verify)=10444527
+
+[PASS] test_draft_real() (gas: 8500104)
+Logs:
+  draft (DNSKEY + MX): RRsets=2 calldata=6756 execGas(real verify)=3041239
+
+[PASS] test_oneVerify_draftMX() (gas: 4949206)
+Logs:
+  one verify() of the draft MX RRSIG, direct: gas=1271526
+
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 182.19ms (349.03ms CPU time)
+
+Ran 2 test suites in 182.60ms (223.10ms CPU time): 10 tests passed, 0 failed, 0 skipped (10 total tests)

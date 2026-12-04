@@ -1,5 +1,11 @@
 No files changed, compilation skipped
 
+Ran 3 tests for test/KeytagCap.t.sol:KeytagCapTest
+[PASS] test_8192Accepted() (gas: 74126)
+[PASS] test_8193Rejected() (gas: 34124)
+[PASS] test_mldsa44RdataAccepted() (gas: 17647)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 225.50µs (264.63µs CPU time)
+
 Ran 6 tests for test/PqSizes.t.sol:PqSizesTest
 [PASS] test_chain_csk() (gas: 15530264)
 Logs:
@@ -41,6 +47,6 @@ Logs:
 
 [PASS] test_draftVectors_stubReceivesFullSizes() (gas: 6564120)
 [PASS] test_draftVectors_wrongDSRejected() (gas: 2967077)
-Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 18.18ms (39.55ms CPU time)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 17.76ms (38.26ms CPU time)
 
-Ran 1 test suite in 92.16ms (18.18ms CPU time): 6 tests passed, 0 failed, 0 skipped (6 total tests)
+Ran 2 test suites in 92.25ms (17.98ms CPU time): 9 tests passed, 0 failed, 0 skipped (9 total tests)

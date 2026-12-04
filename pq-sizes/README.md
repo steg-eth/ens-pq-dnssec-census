@@ -19,7 +19,7 @@ and RRSIGs (2,420-byte signature), and what calldata and gas does a proof cost?
 | Chain | Calldata bytes | Calldata gas (EIP-2028) | EIP-7623 floor | Oracle execution, stub verifier | Tx estimate without verification* | Oracle execution, real verifier | Tx estimate with real verification* |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | one key per zone (`csk`) | 20,100 | 304,284 | 760,710 | 511,799 | ~837,000 | 9,089,069 | ~9.41M |
-| KSK + ZSK per zone (`ksk-zsk`), the realistic case | 24,068 | 368,264 | 920,660 | 630,625 | ~1,020,000 | 10,444,553 | ~10.83M |
+| KSK + ZSK per zone (`ksk-zsk`), the realistic case | 24,068 | 368,264 | 920,660 | 630,625 | ~1,020,000 | 10,444,527 | ~10.83M |
 
 \* 21,000 + max(calldata gas + execution, floor). This counts a direct call to `verifyRRSet`. A `proveAndClaim` through
 the DNS registrar adds its own work. In the KSK + ZSK case each DNSKEY RRset carries two keys (2,673 to 2,712 bytes), and
@@ -59,8 +59,8 @@ Per-step figures are in `results/stub-run.txt` (cumulative execution gas for the
 
 ```sh
 git clone https://github.com/foundry-rs/forge-std lib/forge-std && git -C lib/forge-std checkout 15b2df92a05d4d2f76a06653872fefb287e0e01c
-forge test -vv                         # oracle with stub verifier (6 tests)
-FOUNDRY_PROFILE=fb forge test -vv      # oracle with the Fireblocks verifier (4 tests)
+forge test -vv                         # oracle with stub verifier (6 tests) + 8,192-byte cap (3 tests)
+FOUNDRY_PROFILE=fb forge test -vv      # Fireblocks verifier (4 tests) + per-RRset breakdown (6 tests)
 ```
 
 To regenerate the vectors (needs OpenSSL >= 3.5):

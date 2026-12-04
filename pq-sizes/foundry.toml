@@ -13,7 +13,7 @@ remappings = [
 ]
 gas_limit = "18446744073709551615"
 fs_permissions = [{ access = "read", path = "./vectors" }]
-no_match_contract = "PqSizesMLDSATest"   # needs osaka: FOUNDRY_PROFILE=fb
+no_match_contract = "PqSizesMLDSATest|PqSizesBreakdownTest"   # need osaka: FOUNDRY_PROFILE=fb
 
 # Real ML-DSA-44 verification (optional part): Fireblocks evm-ml-dsa-verifier cca262b targets osaka, so this profile
 # runs the EVM at osaka. The oracle is recompiled for osaka here; the stub figures come from the default (paris) profile.
@@ -22,4 +22,4 @@ evm_version = "osaka"
 out = "out-fb"
 cache_path = "cache-fb"
 no_match_contract = "^$"
-match_contract = "PqSizesMLDSATest"
+match_contract = "PqSizesMLDSATest|PqSizesBreakdownTest"

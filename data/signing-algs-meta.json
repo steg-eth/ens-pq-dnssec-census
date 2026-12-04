@@ -1,0 +1,9 @@
+{
+ "resolver": "Version 1.19.2",
+ "dig": "DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu",
+ "start": "2026-12-04T22:25:24.393Z",
+ "names": 3478,
+ "cd_retried": 40,
+ "end": "2026-12-04T22:28:08.351Z",
+ "raw_archive_sha256": "eae0bb28a3e66466feb1eaacec8e89a81a63570940de4c52021c02180f9e6be9"
+}

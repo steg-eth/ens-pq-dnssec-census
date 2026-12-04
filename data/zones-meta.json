@@ -1,0 +1,13 @@
+{
+ "block": 26550814,
+ "claims": 2242,
+ "imported": 2021,
+ "suffix_list_added": 1294,
+ "suffix_list_confirmed": 1294,
+ "root_tlds": 1435,
+ "root_soa_serial": "2026120402",
+ "root_axfr_sha256": "2fc72aa42e5c71f6683ab21b58bd16e57a9c9ccede00a6c6de62c4e3b20f6f53",
+ "zones": 3478,
+ "rpc_requests": 1299,
+ "at": "2026-12-04T22:25:17.952Z"
+}

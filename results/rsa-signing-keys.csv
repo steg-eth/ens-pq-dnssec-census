@@ -1,0 +1,1171 @@
+population,zone,smallest_signing_rsa_bits,class,weak_key_signs_dnskey_rrset,ds_points_to_weak_key,signing_algs
+current-suffix-list TLD,aaa,1280,<2048,false,false,8+13
+current-suffix-list TLD,aarp,1280,<2048,false,false,8+13
+current-suffix-list TLD,abb,1024,<2048,false,false,8
+current-suffix-list TLD,abbott,1024,<2048,false,false,8
+current-suffix-list TLD,abbvie,2048,>=2048,false,false,8
+current-suffix-list TLD,abc,1024,<2048,false,false,8
+current-suffix-list TLD,able,1280,<2048,false,false,8+13
+current-suffix-list TLD,abudhabi,1280,<2048,true,false,8
+current-suffix-list TLD,ac,1024,<2048,false,false,8
+current-suffix-list TLD,academy,1024,<2048,false,false,8
+current-suffix-list TLD,accenture,1024,<2048,false,false,8
+current-suffix-list TLD,accountant,1280,<2048,false,false,8+13
+current-suffix-list TLD,accountants,1024,<2048,false,false,8
+current-suffix-list TLD,aco,1024,<2048,false,false,8
+current-suffix-list TLD,actor,1024,<2048,false,false,8
+current-suffix-list TLD,ad,1280,<2048,false,false,8
+current-suffix-list TLD,ads,1024,<2048,false,false,8
+current-suffix-list TLD,aeg,1024,<2048,false,false,8
+current-suffix-list TLD,aero,1024,<2048,false,false,8
+current-suffix-list TLD,aetna,1280,<2048,false,false,8+13
+current-suffix-list TLD,af,2048,>=2048,false,false,8
+current-suffix-list TLD,afl,1280,<2048,false,false,8+13
+current-suffix-list TLD,africa,1024,<2048,false,false,8
+current-suffix-list TLD,ag,1024,<2048,false,false,8
+current-suffix-list TLD,agakhan,1024,<2048,false,false,8
+current-suffix-list TLD,agency,1024,<2048,false,false,8
+current-suffix-list TLD,ai,1024,<2048,false,false,8
+current-suffix-list TLD,aig,1280,<2048,false,false,8+13
+current-suffix-list TLD,airbus,1024,<2048,false,false,8
+current-suffix-list TLD,airforce,1024,<2048,false,false,8
+current-suffix-list TLD,airtel,1280,<2048,false,false,8+13
+current-suffix-list TLD,akdn,1024,<2048,false,false,8
+current-suffix-list TLD,alipay,1024,<2048,false,false,8
+current-suffix-list TLD,allfinanz,1024,<2048,false,false,8
+current-suffix-list TLD,allstate,1024,<2048,false,false,8
+current-suffix-list TLD,ally,1280,<2048,false,false,8+13
+current-suffix-list TLD,alstom,1280,<2048,false,false,10
+current-suffix-list TLD,amazon,2048,>=2048,false,false,8
+current-suffix-list TLD,americanexpress,1280,<2048,false,false,8+13
+current-suffix-list TLD,americanfamily,1280,<2048,false,false,8+13
+current-suffix-list TLD,amex,1280,<2048,false,false,8+13
+current-suffix-list TLD,amfam,1280,<2048,false,false,8+13
+current-suffix-list TLD,amica,1280,<2048,false,false,8+13
+current-suffix-list TLD,analytics,1280,<2048,false,false,8+13
+current-suffix-list TLD,android,1024,<2048,false,false,8
+current-suffix-list TLD,anquan,2048,>=2048,false,false,8
+current-suffix-list TLD,anz,1280,<2048,false,false,8+13
+current-suffix-list TLD,aol,1024,<2048,false,false,8
+current-suffix-list TLD,apartments,1024,<2048,false,false,8
+current-suffix-list TLD,app,1024,<2048,false,false,8
+current-suffix-list TLD,ar,2048,>=2048,false,false,8
+current-suffix-list TLD,arab,1280,<2048,true,false,8
+current-suffix-list TLD,aramco,1280,<2048,false,false,8+13
+current-suffix-list TLD,archi,1024,<2048,false,false,8
+current-suffix-list TLD,army,1024,<2048,false,false,8
+current-suffix-list TLD,arpa,2048,>=2048,false,false,8
+current-suffix-list TLD,art,1024,<2048,false,false,8
+current-suffix-list TLD,arte,1024,<2048,false,false,8
+current-suffix-list TLD,as,2048,>=2048,false,false,8
+current-suffix-list TLD,asda,1024,<2048,false,false,8
+current-suffix-list TLD,asia,1024,<2048,false,false,8
+current-suffix-list TLD,associates,1024,<2048,false,false,8
+current-suffix-list TLD,athleta,1280,<2048,false,false,8+13
+current-suffix-list TLD,attorney,1024,<2048,false,false,8
+current-suffix-list TLD,au,2048,>=2048,false,false,8
+current-suffix-list TLD,auction,1024,<2048,false,false,8
+current-suffix-list TLD,audi,1024,<2048,false,false,8
+current-suffix-list TLD,audible,2048,>=2048,false,false,8
+current-suffix-list TLD,auspost,1280,<2048,false,false,8+13
+current-suffix-list TLD,author,2048,>=2048,false,false,8
+current-suffix-list TLD,autos,1024,<2048,false,false,8
+current-suffix-list TLD,aws,2048,>=2048,false,false,8
+current-suffix-list TLD,ax,1024,<2048,true,false,8
+current-suffix-list TLD,axa,1280,<2048,false,false,8+13
+current-suffix-list TLD,az,1024,<2048,false,false,8
+current-suffix-list TLD,azure,2048,>=2048,false,false,8
+current-suffix-list TLD,baby,1024,<2048,false,false,8
+current-suffix-list TLD,baidu,1024,<2048,false,false,8
+current-suffix-list TLD,banamex,1280,<2048,false,false,8+13
+current-suffix-list TLD,band,1024,<2048,false,false,8
+current-suffix-list TLD,barcelona,1280,<2048,false,false,10
+current-suffix-list TLD,barclaycard,1024,<2048,false,false,8
+current-suffix-list TLD,barclays,1024,<2048,false,false,8
+current-suffix-list TLD,barefoot,1024,<2048,false,false,8
+current-suffix-list TLD,bargains,1024,<2048,false,false,8
+current-suffix-list TLD,baseball,1280,<2048,false,false,8+13
+current-suffix-list TLD,basketball,1280,<2048,false,false,8+13
+current-suffix-list TLD,bauhaus,1280,<2048,false,false,10
+current-suffix-list TLD,bayern,1280,<2048,false,false,8
+current-suffix-list TLD,bbc,2048,>=2048,false,false,8
+current-suffix-list TLD,bbt,1024,<2048,false,false,8
+current-suffix-list TLD,bbva,2048,>=2048,false,false,8
+current-suffix-list TLD,bcg,1024,<2048,false,false,8
+current-suffix-list TLD,bcn,1280,<2048,false,false,10
+current-suffix-list TLD,beauty,1280,<2048,false,false,8
+current-suffix-list TLD,berlin,2048,>=2048,false,false,8
+current-suffix-list TLD,best,1024,<2048,false,false,8
+current-suffix-list TLD,bestbuy,1024,<2048,false,false,8
+current-suffix-list TLD,bet,1024,<2048,false,false,8
+current-suffix-list TLD,bg,2048,>=2048,false,false,8
+current-suffix-list TLD,bharti,1280,<2048,false,false,8+13
+current-suffix-list TLD,bible,1280,<2048,false,false,8+13
+current-suffix-list TLD,bid,1280,<2048,false,false,8+13
+current-suffix-list TLD,bike,1024,<2048,false,false,8
+current-suffix-list TLD,bing,2048,>=2048,false,false,8
+current-suffix-list TLD,bingo,1024,<2048,false,false,8
+current-suffix-list TLD,bio,1024,<2048,false,false,8
+current-suffix-list TLD,bj,2048,>=2048,false,false,8
+current-suffix-list TLD,black,1024,<2048,false,false,8
+current-suffix-list TLD,blog,1024,<2048,false,false,8
+current-suffix-list TLD,bloomberg,1024,<2048,false,false,8
+current-suffix-list TLD,blue,1024,<2048,false,false,8
+current-suffix-list TLD,bm,1024,<2048,false,false,8
+current-suffix-list TLD,bms,1024,<2048,false,false,8
+current-suffix-list TLD,bmw,1024,<2048,false,false,8
+current-suffix-list TLD,bn,2048,>=2048,false,false,8
+current-suffix-list TLD,bnpparibas,1024,<2048,false,false,8
+current-suffix-list TLD,boats,1024,<2048,false,false,8
+current-suffix-list TLD,boehringer,1024,<2048,false,false,8
+current-suffix-list TLD,bofa,1024,<2048,false,false,8
+current-suffix-list TLD,bond,1024,<2048,false,false,8
+current-suffix-list TLD,boo,1024,<2048,false,false,8
+current-suffix-list TLD,book,2048,>=2048,false,false,8
+current-suffix-list TLD,booking,1280,<2048,false,false,8+13
+current-suffix-list TLD,bosch,1024,<2048,false,false,8
+current-suffix-list TLD,bot,2048,>=2048,false,false,8
+current-suffix-list TLD,boutique,1024,<2048,false,false,8
+current-suffix-list TLD,box,1024,<2048,false,false,8
+current-suffix-list TLD,bradesco,1024,<2048,false,false,8
+current-suffix-list TLD,bridgestone,1024,<2048,false,false,8
+current-suffix-list TLD,broadway,2048,>=2048,false,false,8
+current-suffix-list TLD,broker,1024,<2048,false,false,8
+current-suffix-list TLD,brother,1024,<2048,false,false,8
+current-suffix-list TLD,bt,1024,<2048,true,false,8
+current-suffix-list TLD,build,1280,<2048,false,false,8
+current-suffix-list TLD,builders,1024,<2048,false,false,8
+current-suffix-list TLD,business,1024,<2048,false,false,8
+current-suffix-list TLD,buy,2048,>=2048,false,false,8
+current-suffix-list TLD,buzz,1280,<2048,false,false,8+13
+current-suffix-list TLD,bz,1024,<2048,false,false,8
+current-suffix-list TLD,cab,1024,<2048,false,false,8
+current-suffix-list TLD,cafe,1024,<2048,false,false,8
+current-suffix-list TLD,cal,1024,<2048,false,false,8
+current-suffix-list TLD,call,2048,>=2048,false,false,8
+current-suffix-list TLD,calvinklein,1280,<2048,false,false,8+13
+current-suffix-list TLD,cam,1024,<2048,false,false,8
+current-suffix-list TLD,camera,1024,<2048,false,false,8
+current-suffix-list TLD,camp,1024,<2048,false,false,8
+current-suffix-list TLD,canon,1024,<2048,false,false,8
+current-suffix-list TLD,capetown,1024,<2048,false,false,8+13
+current-suffix-list TLD,capital,1024,<2048,false,false,8
+current-suffix-list TLD,capitalone,1280,<2048,false,false,8+13
+current-suffix-list TLD,caravan,1280,<2048,false,false,8+13
+current-suffix-list TLD,cards,1024,<2048,false,false,8
+current-suffix-list TLD,care,1024,<2048,false,false,8
+current-suffix-list TLD,career,2048,>=2048,false,false,8
+current-suffix-list TLD,careers,1024,<2048,false,false,8
+current-suffix-list TLD,cash,1024,<2048,false,false,8
+current-suffix-list TLD,casino,1024,<2048,false,false,8
+current-suffix-list TLD,cat,1280,<2048,false,false,10
+current-suffix-list TLD,catering,1024,<2048,false,false,8
+current-suffix-list TLD,catholic,1280,<2048,false,false,8+13
+current-suffix-list TLD,cba,1280,<2048,false,false,8+13
+current-suffix-list TLD,cbn,1280,<2048,false,false,8+13
+current-suffix-list TLD,cbre,1280,<2048,false,false,8+13
+current-suffix-list TLD,center,1024,<2048,false,false,8
+current-suffix-list TLD,ceo,1024,<2048,false,false,8
+current-suffix-list TLD,cern,1024,<2048,false,false,8
+current-suffix-list TLD,cfa,1024,<2048,false,false,8
+current-suffix-list TLD,cfd,1280,<2048,false,false,8
+current-suffix-list TLD,chanel,1024,<2048,false,false,8
+current-suffix-list TLD,channel,1024,<2048,false,false,8
+current-suffix-list TLD,charity,1024,<2048,false,false,8
+current-suffix-list TLD,chase,1280,<2048,false,false,8
+current-suffix-list TLD,chat,1024,<2048,false,false,8
+current-suffix-list TLD,cheap,1024,<2048,false,false,8
+current-suffix-list TLD,chintai,1280,<2048,false,false,8
+current-suffix-list TLD,chrome,1024,<2048,false,false,8
+current-suffix-list TLD,church,1024,<2048,false,false,8
+current-suffix-list TLD,cipriani,1024,<2048,false,false,8
+current-suffix-list TLD,circle,1024,<2048,false,false,8
+current-suffix-list TLD,cisco,1280,<2048,false,false,8
+current-suffix-list TLD,citadel,1024,<2048,false,false,8
+current-suffix-list TLD,citi,1280,<2048,false,false,8
+current-suffix-list TLD,citic,1024,<2048,false,false,8
+current-suffix-list TLD,city,1024,<2048,false,false,8
+current-suffix-list TLD,cl,1280,<2048,true,false,8
+current-suffix-list TLD,claims,1024,<2048,false,false,8
+current-suffix-list TLD,cleaning,1024,<2048,false,false,8
+current-suffix-list TLD,clinic,1024,<2048,false,false,8
+current-suffix-list TLD,clinique,1024,<2048,false,false,8
+current-suffix-list TLD,clothing,1024,<2048,false,false,8
+current-suffix-list TLD,clubmed,1024,<2048,false,false,8
+current-suffix-list TLD,cn,1024,<2048,true,false,8
+current-suffix-list TLD,co,1280,<2048,false,false,8
+current-suffix-list TLD,coach,1024,<2048,false,false,8
+current-suffix-list TLD,codes,1024,<2048,false,false,8
+current-suffix-list TLD,coffee,1024,<2048,false,false,8
+current-suffix-list TLD,college,1024,<2048,false,false,8
+current-suffix-list TLD,cologne,1024,<2048,false,false,8+13
+current-suffix-list TLD,commbank,1280,<2048,false,false,8
+current-suffix-list TLD,community,1024,<2048,false,false,8
+current-suffix-list TLD,company,1024,<2048,false,false,8
+current-suffix-list TLD,computer,1024,<2048,false,false,8
+current-suffix-list TLD,condos,1024,<2048,false,false,8
+current-suffix-list TLD,construction,1024,<2048,false,false,8
+current-suffix-list TLD,consulting,1024,<2048,false,false,8
+current-suffix-list TLD,contact,1024,<2048,false,false,8
+current-suffix-list TLD,contractors,1024,<2048,false,false,8
+current-suffix-list TLD,cool,1024,<2048,false,false,8
+current-suffix-list TLD,coupon,1024,<2048,false,false,8
+current-suffix-list TLD,coupons,1024,<2048,false,false,8
+current-suffix-list TLD,cpa,1280,<2048,false,false,8
+current-suffix-list TLD,credit,1024,<2048,false,false,8
+current-suffix-list TLD,creditcard,1024,<2048,false,false,8
+current-suffix-list TLD,cricket,1280,<2048,false,false,8
+current-suffix-list TLD,crown,1024,<2048,false,false,8
+current-suffix-list TLD,crs,1024,<2048,false,false,8
+current-suffix-list TLD,cruise,1024,<2048,false,false,8
+current-suffix-list TLD,cruises,1024,<2048,false,false,8
+current-suffix-list TLD,cuisinella,1280,<2048,false,false,8
+current-suffix-list TLD,cx,2048,>=2048,false,false,8
+current-suffix-list TLD,cymru,2048,>=2048,false,false,8
+current-suffix-list TLD,dad,1024,<2048,false,false,8
+current-suffix-list TLD,dance,1024,<2048,false,false,8
+current-suffix-list TLD,date,1280,<2048,false,false,8
+current-suffix-list TLD,dating,1024,<2048,false,false,8
+current-suffix-list TLD,datsun,1024,<2048,false,false,8
+current-suffix-list TLD,day,1024,<2048,false,false,8
+current-suffix-list TLD,dclk,1024,<2048,false,false,8
+current-suffix-list TLD,de,1024,<2048,false,false,8
+current-suffix-list TLD,deal,2048,>=2048,false,false,8
+current-suffix-list TLD,dealer,1024,<2048,false,false,8
+current-suffix-list TLD,deals,1024,<2048,false,false,8
+current-suffix-list TLD,degree,1024,<2048,false,false,8
+current-suffix-list TLD,delivery,1024,<2048,false,false,8
+current-suffix-list TLD,dell,1280,<2048,false,false,8
+current-suffix-list TLD,delta,1024,<2048,false,false,8
+current-suffix-list TLD,democrat,1024,<2048,false,false,8
+current-suffix-list TLD,dental,1024,<2048,false,false,8
+current-suffix-list TLD,dentist,1024,<2048,false,false,8
+current-suffix-list TLD,desi,2048,>=2048,false,false,8
+current-suffix-list TLD,dev,1024,<2048,false,false,8
+current-suffix-list TLD,diamonds,1024,<2048,false,false,8
+current-suffix-list TLD,digital,1024,<2048,false,false,8
+current-suffix-list TLD,direct,1024,<2048,false,false,8
+current-suffix-list TLD,directory,1024,<2048,false,false,8
+current-suffix-list TLD,discount,1024,<2048,false,false,8
+current-suffix-list TLD,discover,2048,>=2048,false,false,8
+current-suffix-list TLD,dj,1024,<2048,true,false,8
+current-suffix-list TLD,dnp,1024,<2048,false,false,8
+current-suffix-list TLD,docs,1024,<2048,false,false,8
+current-suffix-list TLD,doctor,1024,<2048,false,false,8
+current-suffix-list TLD,dog,1024,<2048,false,false,8
+current-suffix-list TLD,domains,1024,<2048,false,false,8
+current-suffix-list TLD,download,1280,<2048,false,false,8
+current-suffix-list TLD,drive,1024,<2048,false,false,8
+current-suffix-list TLD,dubai,1280,<2048,true,false,8
+current-suffix-list TLD,dupont,1280,<2048,false,false,8
+current-suffix-list TLD,durban,1024,<2048,false,false,8+13
+current-suffix-list TLD,dvag,1024,<2048,false,false,8
+current-suffix-list TLD,dz,2048,>=2048,false,false,8
+current-suffix-list TLD,earth,1280,<2048,false,false,8
+current-suffix-list TLD,eat,1024,<2048,false,false,8
+current-suffix-list TLD,eco,1024,<2048,false,false,8
+current-suffix-list TLD,edeka,1024,<2048,false,false,8
+current-suffix-list TLD,education,1024,<2048,false,false,8
+current-suffix-list TLD,ee,1024,<2048,true,false,8
+current-suffix-list TLD,email,1024,<2048,false,false,8
+current-suffix-list TLD,emerck,1024,<2048,false,false,8
+current-suffix-list TLD,energy,1024,<2048,false,false,8
+current-suffix-list TLD,engineer,1024,<2048,false,false,8
+current-suffix-list TLD,engineering,1024,<2048,false,false,8
+current-suffix-list TLD,enterprises,1024,<2048,false,false,8
+current-suffix-list TLD,epson,1024,<2048,false,false,8
+current-suffix-list TLD,equipment,1024,<2048,false,false,8
+current-suffix-list TLD,ericsson,1024,<2048,false,false,8
+current-suffix-list TLD,erni,1280,<2048,false,false,10
+current-suffix-list TLD,es,2048,>=2048,false,false,8
+current-suffix-list TLD,esq,1024,<2048,false,false,8
+current-suffix-list TLD,estate,1024,<2048,false,false,8
+current-suffix-list TLD,et,1024,<2048,false,false,8
+current-suffix-list TLD,eu,1024,<2048,true,false,8
+current-suffix-list TLD,eurovision,1280,<2048,false,false,10
+current-suffix-list TLD,eus,1280,<2048,false,false,10
+current-suffix-list TLD,events,1024,<2048,false,false,8
+current-suffix-list TLD,exchange,1024,<2048,false,false,8
+current-suffix-list TLD,expert,1024,<2048,false,false,8
+current-suffix-list TLD,exposed,1024,<2048,false,false,8
+current-suffix-list TLD,express,1024,<2048,false,false,8
+current-suffix-list TLD,extraspace,1024,<2048,false,false,8
+current-suffix-list TLD,fage,1024,<2048,false,false,8
+current-suffix-list TLD,fail,1024,<2048,false,false,8
+current-suffix-list TLD,fairwinds,2048,>=2048,false,false,8
+current-suffix-list TLD,faith,1280,<2048,false,false,8
+current-suffix-list TLD,family,1024,<2048,false,false,8
+current-suffix-list TLD,fan,1024,<2048,false,false,8
+current-suffix-list TLD,fans,1024,<2048,false,false,8
+current-suffix-list TLD,farm,1024,<2048,false,false,8
+current-suffix-list TLD,farmers,1280,<2048,false,false,8
+current-suffix-list TLD,fast,2048,>=2048,false,false,8
+current-suffix-list TLD,fedex,1024,<2048,false,false,8
+current-suffix-list TLD,ferrari,1024,<2048,false,false,8
+current-suffix-list TLD,ferrero,1280,<2048,false,false,8
+current-suffix-list TLD,fidelity,1024,<2048,false,false,8
+current-suffix-list TLD,fido,1024,<2048,false,false,8
+current-suffix-list TLD,film,1280,<2048,false,false,8
+current-suffix-list TLD,finance,1024,<2048,false,false,8
+current-suffix-list TLD,financial,1024,<2048,false,false,8
+current-suffix-list TLD,fire,2048,>=2048,false,false,8
+current-suffix-list TLD,firestone,1024,<2048,false,false,8
+current-suffix-list TLD,firmdale,2048,>=2048,false,false,8
+current-suffix-list TLD,fish,1024,<2048,false,false,8
+current-suffix-list TLD,fitness,1024,<2048,false,false,8
+current-suffix-list TLD,flickr,1280,<2048,false,false,8
+current-suffix-list TLD,flights,1024,<2048,false,false,8
+current-suffix-list TLD,flir,1280,<2048,false,false,8
+current-suffix-list TLD,florist,1024,<2048,false,false,8
+current-suffix-list TLD,fly,1024,<2048,false,false,8
+current-suffix-list TLD,fm,1024,<2048,false,false,8
+current-suffix-list TLD,fo,1024,<2048,false,false,8
+current-suffix-list TLD,foo,1024,<2048,false,false,8
+current-suffix-list TLD,football,1024,<2048,false,false,8
+current-suffix-list TLD,ford,1280,<2048,false,false,8
+current-suffix-list TLD,forex,1024,<2048,false,false,8
+current-suffix-list TLD,forsale,1024,<2048,false,false,8
+current-suffix-list TLD,foundation,1024,<2048,false,false,8
+current-suffix-list TLD,fox,1280,<2048,false,false,8
+current-suffix-list TLD,free,2048,>=2048,false,false,8
+current-suffix-list TLD,fresenius,1024,<2048,false,false,8
+current-suffix-list TLD,frogans,1024,<2048,false,false,8
+current-suffix-list TLD,frontier,1280,<2048,false,false,8
+current-suffix-list TLD,ftr,1280,<2048,false,false,8
+current-suffix-list TLD,fujitsu,1024,<2048,false,false,8
+current-suffix-list TLD,fund,1024,<2048,false,false,8
+current-suffix-list TLD,furniture,1024,<2048,false,false,8
+current-suffix-list TLD,futbol,1024,<2048,false,false,8
+current-suffix-list TLD,fyi,1024,<2048,false,false,8
+current-suffix-list TLD,gal,1280,<2048,false,false,10
+current-suffix-list TLD,gallery,1024,<2048,false,false,8
+current-suffix-list TLD,gallo,1024,<2048,false,false,8
+current-suffix-list TLD,gallup,1024,<2048,false,false,8
+current-suffix-list TLD,games,1024,<2048,false,false,8
+current-suffix-list TLD,gap,1280,<2048,false,false,8
+current-suffix-list TLD,gbiz,1024,<2048,false,false,8
+current-suffix-list TLD,gd,1024,<2048,false,false,7
+current-suffix-list TLD,gdn,2048,>=2048,false,false,8
+current-suffix-list TLD,ge,1024,<2048,false,false,8
+current-suffix-list TLD,gea,1024,<2048,false,false,8
+current-suffix-list TLD,genting,1024,<2048,false,false,8
+current-suffix-list TLD,george,1280,<2048,false,false,8
+current-suffix-list TLD,gg,2048,>=2048,false,false,8
+current-suffix-list TLD,ggee,1024,<2048,false,false,8
+current-suffix-list TLD,gi,1024,<2048,false,false,8
+current-suffix-list TLD,gifts,1024,<2048,false,false,8
+current-suffix-list TLD,gives,1024,<2048,false,false,8
+current-suffix-list TLD,giving,1024,<2048,false,false,8
+current-suffix-list TLD,gl,2048,>=2048,false,false,8
+current-suffix-list TLD,glass,1024,<2048,false,false,8
+current-suffix-list TLD,gle,1024,<2048,false,false,8
+current-suffix-list TLD,global,1024,<2048,false,false,8
+current-suffix-list TLD,gmail,1024,<2048,false,false,8
+current-suffix-list TLD,gmbh,1024,<2048,false,false,8
+current-suffix-list TLD,gmo,1024,<2048,false,false,8
+current-suffix-list TLD,gmx,1280,<2048,false,false,10
+current-suffix-list TLD,gn,2048,>=2048,false,false,8
+current-suffix-list TLD,gold,1024,<2048,false,false,8
+current-suffix-list TLD,goldpoint,1024,<2048,false,false,8
+current-suffix-list TLD,golf,1024,<2048,false,false,8
+current-suffix-list TLD,goodyear,1024,<2048,false,false,8
+current-suffix-list TLD,goog,1024,<2048,false,false,8
+current-suffix-list TLD,google,1024,<2048,false,false,8
+current-suffix-list TLD,gop,2048,>=2048,false,false,8
+current-suffix-list TLD,got,1024,<2048,false,false,8
+current-suffix-list TLD,grainger,1280,<2048,false,false,8
+current-suffix-list TLD,graphics,1024,<2048,false,false,8
+current-suffix-list TLD,gratis,1024,<2048,false,false,8
+current-suffix-list TLD,green,1024,<2048,false,false,8
+current-suffix-list TLD,gripe,1024,<2048,false,false,8
+current-suffix-list TLD,grocery,1280,<2048,false,false,8
+current-suffix-list TLD,group,1024,<2048,false,false,8
+current-suffix-list TLD,gs,2048,>=2048,false,false,8
+current-suffix-list TLD,gucci,2048,>=2048,false,false,8
+current-suffix-list TLD,guge,1024,<2048,false,false,8
+current-suffix-list TLD,guide,1024,<2048,false,false,8
+current-suffix-list TLD,guru,1024,<2048,false,false,8
+current-suffix-list TLD,gw,2048,>=2048,false,false,10
+current-suffix-list TLD,gy,2048,>=2048,false,false,8
+current-suffix-list TLD,hair,1280,<2048,false,false,8
+current-suffix-list TLD,hamburg,2048,>=2048,false,false,8
+current-suffix-list TLD,hangout,1024,<2048,false,false,8
+current-suffix-list TLD,haus,1024,<2048,false,false,8
+current-suffix-list TLD,hbo,1280,<2048,false,false,8
+current-suffix-list TLD,hdfc,1024,<2048,false,false,8
+current-suffix-list TLD,hdfcbank,1024,<2048,false,false,8
+current-suffix-list TLD,healthcare,1024,<2048,false,false,8
+current-suffix-list TLD,here,1024,<2048,false,false,8
+current-suffix-list TLD,hermes,1024,<2048,false,false,8
+current-suffix-list TLD,hisamitsu,1024,<2048,false,false,8
+current-suffix-list TLD,hitachi,1024,<2048,false,false,8
+current-suffix-list TLD,hk,1024,<2048,false,false,8
+current-suffix-list TLD,hkt,1024,<2048,false,false,8
+current-suffix-list TLD,hn,2048,>=2048,false,false,8
+current-suffix-list TLD,hockey,1024,<2048,false,false,8
+current-suffix-list TLD,holdings,1024,<2048,false,false,8
+current-suffix-list TLD,holiday,1024,<2048,false,false,8
+current-suffix-list TLD,homedepot,1024,<2048,false,false,8
+current-suffix-list TLD,homegoods,1280,<2048,false,false,8
+current-suffix-list TLD,homes,1024,<2048,false,false,8
+current-suffix-list TLD,homesense,1280,<2048,false,false,8
+current-suffix-list TLD,honda,1024,<2048,false,false,8
+current-suffix-list TLD,hospital,1024,<2048,false,false,8
+current-suffix-list TLD,hot,2048,>=2048,false,false,8
+current-suffix-list TLD,hotels,1280,<2048,false,false,8
+current-suffix-list TLD,hotmail,2048,>=2048,false,false,8
+current-suffix-list TLD,house,1024,<2048,false,false,8
+current-suffix-list TLD,how,1024,<2048,false,false,8
+current-suffix-list TLD,hr,1024,<2048,true,false,8
+current-suffix-list TLD,hsbc,1280,<2048,false,false,8
+current-suffix-list TLD,ht,2048,>=2048,false,false,8
+current-suffix-list TLD,hu,2048,>=2048,false,false,8
+current-suffix-list TLD,hughes,1024,<2048,false,false,8
+current-suffix-list TLD,hyatt,1280,<2048,false,false,8
+current-suffix-list TLD,hyundai,1024,<2048,false,false,8
+current-suffix-list TLD,ibm,1280,<2048,false,false,8
+current-suffix-list TLD,icbc,1024,<2048,false,false,8
+current-suffix-list TLD,ice,1024,<2048,false,false,8
+current-suffix-list TLD,icu,1024,<2048,false,false,8
+current-suffix-list TLD,id,2048,>=2048,false,false,8
+current-suffix-list TLD,ieee,2048,>=2048,false,false,8
+current-suffix-list TLD,ifm,1280,<2048,false,false,10
+current-suffix-list TLD,ikano,2048,>=2048,false,false,8
+current-suffix-list TLD,imamat,1024,<2048,false,false,8
+current-suffix-list TLD,imdb,2048,>=2048,false,false,8
+current-suffix-list TLD,immo,1024,<2048,false,false,8
+current-suffix-list TLD,immobilien,1024,<2048,false,false,8
+current-suffix-list TLD,inc,1024,<2048,false,false,8
+current-suffix-list TLD,industries,1024,<2048,false,false,8
+current-suffix-list TLD,infiniti,1024,<2048,false,false,8
+current-suffix-list TLD,info,1024,<2048,false,false,8
+current-suffix-list TLD,ing,1024,<2048,false,false,8
+current-suffix-list TLD,institute,1024,<2048,false,false,8
+current-suffix-list TLD,insure,1024,<2048,false,false,8
+current-suffix-list TLD,international,1024,<2048,false,false,8
+current-suffix-list TLD,intuit,1280,<2048,false,false,8
+current-suffix-list TLD,investments,1024,<2048,false,false,8
+current-suffix-list TLD,io,1024,<2048,false,false,8
+current-suffix-list TLD,ipiranga,1280,<2048,false,false,8
+current-suffix-list TLD,irish,1024,<2048,false,false,8
+current-suffix-list TLD,ismaili,1024,<2048,false,false,8
+current-suffix-list TLD,ist,1024,<2048,false,false,8
+current-suffix-list TLD,istanbul,1024,<2048,false,false,8
+current-suffix-list TLD,itau,1280,<2048,false,false,8
+current-suffix-list TLD,itv,1024,<2048,false,false,8
+current-suffix-list TLD,jaguar,1024,<2048,false,false,8
+current-suffix-list TLD,java,1024,<2048,false,false,8
+current-suffix-list TLD,jcb,1024,<2048,false,false,8
+current-suffix-list TLD,je,2048,>=2048,false,false,8
+current-suffix-list TLD,jeep,1024,<2048,false,false,8
+current-suffix-list TLD,jetzt,1024,<2048,false,false,8
+current-suffix-list TLD,jewelry,1024,<2048,false,false,8
+current-suffix-list TLD,jio,1024,<2048,false,false,8
+current-suffix-list TLD,jll,1024,<2048,false,false,8
+current-suffix-list TLD,jmp,1280,<2048,false,false,8
+current-suffix-list TLD,jnj,1280,<2048,false,false,8
+current-suffix-list TLD,jobs,2048,>=2048,false,false,8
+current-suffix-list TLD,joburg,1024,<2048,false,false,8+13
+current-suffix-list TLD,jot,1024,<2048,false,false,8
+current-suffix-list TLD,joy,2048,>=2048,false,false,8
+current-suffix-list TLD,jp,1024,<2048,false,false,8
+current-suffix-list TLD,jpmorgan,1280,<2048,false,false,8
+current-suffix-list TLD,jprs,1024,<2048,false,false,8
+current-suffix-list TLD,kaufen,1024,<2048,false,false,8
+current-suffix-list TLD,kddi,1024,<2048,false,false,8
+current-suffix-list TLD,ke,2048,>=2048,false,false,8
+current-suffix-list TLD,kerryhotels,1024,<2048,false,false,8
+current-suffix-list TLD,kerryproperties,1024,<2048,false,false,8
+current-suffix-list TLD,kg,2048,>=2048,false,false,8
+current-suffix-list TLD,ki,2048,>=2048,false,false,8
+current-suffix-list TLD,kia,1024,<2048,false,false,8
+current-suffix-list TLD,kids,1024,<2048,false,false,8
+current-suffix-list TLD,kim,1024,<2048,false,false,8
+current-suffix-list TLD,kindle,2048,>=2048,false,false,8
+current-suffix-list TLD,kitchen,1024,<2048,false,false,8
+current-suffix-list TLD,kiwi,1024,<2048,false,false,8
+current-suffix-list TLD,koeln,1024,<2048,false,false,8+13
+current-suffix-list TLD,komatsu,1024,<2048,false,false,8
+current-suffix-list TLD,kosher,1024,<2048,false,false,8
+current-suffix-list TLD,kpmg,1280,<2048,false,false,8
+current-suffix-list TLD,krd,1280,<2048,false,false,8
+current-suffix-list TLD,kred,1024,<2048,false,false,8
+current-suffix-list TLD,kuokgroup,1024,<2048,false,false,8
+current-suffix-list TLD,kw,2048,>=2048,false,false,8
+current-suffix-list TLD,kyoto,1024,<2048,false,false,8
+current-suffix-list TLD,la,1024,<2048,false,false,7
+current-suffix-list TLD,lacaixa,1280,<2048,false,false,10
+current-suffix-list TLD,lamborghini,1024,<2048,false,false,8
+current-suffix-list TLD,lamer,1024,<2048,false,false,8
+current-suffix-list TLD,land,1024,<2048,false,false,8
+current-suffix-list TLD,landrover,1024,<2048,false,false,8
+current-suffix-list TLD,lanxess,1280,<2048,false,false,8
+current-suffix-list TLD,lasalle,1024,<2048,false,false,8
+current-suffix-list TLD,lat,1024,<2048,false,false,8
+current-suffix-list TLD,latrobe,1280,<2048,false,false,8
+current-suffix-list TLD,lawyer,1024,<2048,false,false,8
+current-suffix-list TLD,lb,2048,>=2048,false,false,8
+current-suffix-list TLD,lc,1024,<2048,false,false,8
+current-suffix-list TLD,lds,1024,<2048,false,false,8
+current-suffix-list TLD,lease,1024,<2048,false,false,8
+current-suffix-list TLD,lefrak,1024,<2048,false,false,8
+current-suffix-list TLD,legal,1024,<2048,false,false,8
+current-suffix-list TLD,lego,1024,<2048,false,false,8
+current-suffix-list TLD,lexus,1024,<2048,false,false,8
+current-suffix-list TLD,lgbt,1024,<2048,false,false,8
+current-suffix-list TLD,life,1024,<2048,false,false,8
+current-suffix-list TLD,lifeinsurance,1280,<2048,false,false,8
+current-suffix-list TLD,lighting,1024,<2048,false,false,8
+current-suffix-list TLD,like,2048,>=2048,false,false,8
+current-suffix-list TLD,lilly,1280,<2048,false,false,8
+current-suffix-list TLD,limited,1024,<2048,false,false,8
+current-suffix-list TLD,limo,1024,<2048,false,false,8
+current-suffix-list TLD,lincoln,1280,<2048,false,false,8
+current-suffix-list TLD,live,1024,<2048,false,false,8
+current-suffix-list TLD,llc,1024,<2048,false,false,8
+current-suffix-list TLD,loan,1280,<2048,false,false,8
+current-suffix-list TLD,loans,1024,<2048,false,false,8
+current-suffix-list TLD,locus,2048,>=2048,false,false,8
+current-suffix-list TLD,london,1024,<2048,false,false,8
+current-suffix-list TLD,lotte,1024,<2048,false,false,8
+current-suffix-list TLD,lotto,1024,<2048,false,false,8
+current-suffix-list TLD,lr,2048,>=2048,false,false,8
+current-suffix-list TLD,ls,2048,>=2048,false,false,8
+current-suffix-list TLD,ltd,1024,<2048,false,false,8
+current-suffix-list TLD,ltda,1024,<2048,false,false,8
+current-suffix-list TLD,lu,2048,>=2048,false,false,8
+current-suffix-list TLD,lundbeck,1024,<2048,false,false,8
+current-suffix-list TLD,luxury,1280,<2048,false,false,8
+current-suffix-list TLD,lv,2048,>=2048,false,false,8
+current-suffix-list TLD,ly,2048,>=2048,false,false,8
+current-suffix-list TLD,ma,1024,<2048,true,false,8
+current-suffix-list TLD,madrid,1280,<2048,false,false,10
+current-suffix-list TLD,maif,1024,<2048,false,false,8
+current-suffix-list TLD,maison,1024,<2048,false,false,8
+current-suffix-list TLD,makeup,1280,<2048,false,false,8
+current-suffix-list TLD,man,1280,<2048,false,false,10
+current-suffix-list TLD,management,1024,<2048,false,false,8
+current-suffix-list TLD,mango,1024,<2048,false,false,10
+current-suffix-list TLD,map,1024,<2048,false,false,8
+current-suffix-list TLD,market,1024,<2048,false,false,8
+current-suffix-list TLD,marketing,1024,<2048,false,false,8
+current-suffix-list TLD,markets,1024,<2048,false,false,8
+current-suffix-list TLD,marriott,1024,<2048,false,false,8
+current-suffix-list TLD,marshalls,1280,<2048,false,false,8
+current-suffix-list TLD,mattel,1280,<2048,false,false,8
+current-suffix-list TLD,mba,1024,<2048,false,false,8
+current-suffix-list TLD,mc,1024,<2048,false,false,8
+current-suffix-list TLD,mckinsey,1024,<2048,false,false,8
+current-suffix-list TLD,me,1024,<2048,false,false,8
+current-suffix-list TLD,med,2048,>=2048,false,false,8
+current-suffix-list TLD,media,1024,<2048,false,false,8
+current-suffix-list TLD,meet,1024,<2048,false,false,8
+current-suffix-list TLD,meme,1024,<2048,false,false,8
+current-suffix-list TLD,memorial,1024,<2048,false,false,8
+current-suffix-list TLD,men,1280,<2048,false,false,8
+current-suffix-list TLD,menu,1280,<2048,false,false,8
+current-suffix-list TLD,merckmsd,1280,<2048,false,false,8
+current-suffix-list TLD,mg,2048,>=2048,false,false,8
+current-suffix-list TLD,microsoft,2048,>=2048,false,false,8
+current-suffix-list TLD,mil,1024,<2048,true,false,8
+current-suffix-list TLD,mini,1024,<2048,false,false,8
+current-suffix-list TLD,mint,1280,<2048,false,false,8
+current-suffix-list TLD,mit,1024,<2048,false,false,8
+current-suffix-list TLD,mitsubishi,1024,<2048,false,false,8
+current-suffix-list TLD,mlb,1280,<2048,false,false,8
+current-suffix-list TLD,mls,1024,<2048,false,false,8
+current-suffix-list TLD,mn,1024,<2048,false,false,8
+current-suffix-list TLD,mobi,1024,<2048,false,false,8
+current-suffix-list TLD,moda,1024,<2048,false,false,8
+current-suffix-list TLD,moe,1280,<2048,false,false,8
+current-suffix-list TLD,moi,2048,>=2048,false,false,8
+current-suffix-list TLD,monash,1280,<2048,false,false,8
+current-suffix-list TLD,money,1024,<2048,false,false,8
+current-suffix-list TLD,mormon,1024,<2048,false,false,8
+current-suffix-list TLD,mortgage,1024,<2048,false,false,8
+current-suffix-list TLD,moscow,1024,<2048,false,false,8
+current-suffix-list TLD,moto,1280,<2048,false,false,8
+current-suffix-list TLD,motorcycles,1024,<2048,false,false,8
+current-suffix-list TLD,mov,1024,<2048,false,false,8
+current-suffix-list TLD,movie,1024,<2048,false,false,8
+current-suffix-list TLD,mr,2048,>=2048,false,false,8
+current-suffix-list TLD,ms,2048,>=2048,false,false,8
+current-suffix-list TLD,msd,1280,<2048,false,false,8
+current-suffix-list TLD,mtn,2048,>=2048,false,false,8
+current-suffix-list TLD,mtr,1024,<2048,false,false,8
+current-suffix-list TLD,mu,1024,<2048,false,false,8
+current-suffix-list TLD,mx,1024,<2048,true,false,8
+current-suffix-list TLD,na,2048,>=2048,false,false,8
+current-suffix-list TLD,nab,1024,<2048,false,false,8
+current-suffix-list TLD,nagoya,1024,<2048,false,false,8
+current-suffix-list TLD,navy,1024,<2048,false,false,8
+current-suffix-list TLD,nba,1280,<2048,false,false,8
+current-suffix-list TLD,nc,2048,>=2048,false,false,8
+current-suffix-list TLD,nec,1024,<2048,false,false,8
+current-suffix-list TLD,netbank,1280,<2048,false,false,8
+current-suffix-list TLD,netflix,1280,<2048,false,false,8
+current-suffix-list TLD,network,1024,<2048,false,false,8
+current-suffix-list TLD,new,1024,<2048,false,false,8
+current-suffix-list TLD,news,1024,<2048,false,false,8
+current-suffix-list TLD,next,1024,<2048,false,false,8
+current-suffix-list TLD,nextdirect,1024,<2048,false,false,8
+current-suffix-list TLD,nexus,1024,<2048,false,false,8
+current-suffix-list TLD,nf,2048,>=2048,false,false,8
+current-suffix-list TLD,nfl,1280,<2048,false,false,8
+current-suffix-list TLD,ngo,1024,<2048,false,false,8
+current-suffix-list TLD,nhk,1024,<2048,false,false,8
+current-suffix-list TLD,nico,1024,<2048,false,false,8
+current-suffix-list TLD,nike,1280,<2048,false,false,8
+current-suffix-list TLD,nikon,1024,<2048,false,false,8
+current-suffix-list TLD,ninja,1024,<2048,false,false,8
+current-suffix-list TLD,nissan,1024,<2048,false,false,8
+current-suffix-list TLD,nissay,1024,<2048,false,false,8
+current-suffix-list TLD,nokia,1024,<2048,false,false,8
+current-suffix-list TLD,norton,1280,<2048,false,false,8
+current-suffix-list TLD,now,2048,>=2048,false,false,8
+current-suffix-list TLD,nowruz,2048,>=2048,false,false,8
+current-suffix-list TLD,nowtv,1024,<2048,false,false,8
+current-suffix-list TLD,nra,1024,<2048,false,false,8
+current-suffix-list TLD,nrw,1280,<2048,false,false,10
+current-suffix-list TLD,ntt,1024,<2048,false,false,8
+current-suffix-list TLD,nz,1024,<2048,false,false,8
+current-suffix-list TLD,obi,1024,<2048,false,false,8
+current-suffix-list TLD,office,2048,>=2048,false,false,8
+current-suffix-list TLD,okinawa,1024,<2048,false,false,8
+current-suffix-list TLD,olayan,1280,<2048,false,false,8
+current-suffix-list TLD,olayangroup,1280,<2048,false,false,8
+current-suffix-list TLD,om,1280,<2048,false,false,8
+current-suffix-list TLD,omega,2048,>=2048,false,false,8
+current-suffix-list TLD,one,1280,<2048,false,false,8
+current-suffix-list TLD,ong,1024,<2048,false,false,8
+current-suffix-list TLD,onl,1024,<2048,false,false,8
+current-suffix-list TLD,ooo,1024,<2048,false,false,8
+current-suffix-list TLD,open,1280,<2048,false,false,8
+current-suffix-list TLD,oracle,1024,<2048,false,false,8
+current-suffix-list TLD,orange,1024,<2048,false,false,8
+current-suffix-list TLD,org,1024,<2048,false,false,8
+current-suffix-list TLD,organic,1024,<2048,false,false,8
+current-suffix-list TLD,origins,1024,<2048,false,false,8
+current-suffix-list TLD,osaka,1280,<2048,false,false,8
+current-suffix-list TLD,otsuka,1024,<2048,false,false,8
+current-suffix-list TLD,page,1024,<2048,false,false,8
+current-suffix-list TLD,panasonic,1024,<2048,false,false,8
+current-suffix-list TLD,pars,2048,>=2048,false,false,8
+current-suffix-list TLD,partners,1024,<2048,false,false,8
+current-suffix-list TLD,parts,1024,<2048,false,false,8
+current-suffix-list TLD,party,1280,<2048,false,false,8
+current-suffix-list TLD,pay,2048,>=2048,false,false,8
+current-suffix-list TLD,pccw,1024,<2048,false,false,8
+current-suffix-list TLD,pe,2048,>=2048,false,false,8
+current-suffix-list TLD,pet,1024,<2048,false,false,8
+current-suffix-list TLD,pfizer,1280,<2048,false,false,8
+current-suffix-list TLD,pharmacy,2048,>=2048,false,false,8
+current-suffix-list TLD,phd,1024,<2048,false,false,8
+current-suffix-list TLD,philips,1280,<2048,false,false,8
+current-suffix-list TLD,photography,1024,<2048,false,false,8
+current-suffix-list TLD,photos,1024,<2048,false,false,8
+current-suffix-list TLD,physio,1280,<2048,false,false,8
+current-suffix-list TLD,pictet,1024,<2048,false,false,8
+current-suffix-list TLD,pictures,1024,<2048,false,false,8
+current-suffix-list TLD,pin,2048,>=2048,false,false,8
+current-suffix-list TLD,ping,1280,<2048,false,false,8
+current-suffix-list TLD,pink,1024,<2048,false,false,8
+current-suffix-list TLD,pioneer,2048,>=2048,false,false,8
+current-suffix-list TLD,pizza,1024,<2048,false,false,8
+current-suffix-list TLD,pl,2048,>=2048,false,false,8
+current-suffix-list TLD,place,1024,<2048,false,false,8
+current-suffix-list TLD,play,1024,<2048,false,false,8
+current-suffix-list TLD,playstation,1024,<2048,false,false,8
+current-suffix-list TLD,plumbing,1024,<2048,false,false,8
+current-suffix-list TLD,plus,1024,<2048,false,false,8
+current-suffix-list TLD,pnc,1024,<2048,false,false,8
+current-suffix-list TLD,pohl,1024,<2048,false,false,8
+current-suffix-list TLD,poker,1024,<2048,false,false,8
+current-suffix-list TLD,post,1024,<2048,false,false,8
+current-suffix-list TLD,pr,1024,<2048,false,false,8
+current-suffix-list TLD,praxi,1280,<2048,false,false,8
+current-suffix-list TLD,prime,2048,>=2048,false,false,8
+current-suffix-list TLD,pro,1024,<2048,false,false,8
+current-suffix-list TLD,prod,1024,<2048,false,false,8
+current-suffix-list TLD,productions,1024,<2048,false,false,8
+current-suffix-list TLD,prof,1024,<2048,false,false,8
+current-suffix-list TLD,progressive,1024,<2048,false,false,8
+current-suffix-list TLD,promo,1024,<2048,false,false,8
+current-suffix-list TLD,properties,1024,<2048,false,false,8
+current-suffix-list TLD,protection,1024,<2048,false,false,8
+current-suffix-list TLD,pru,1280,<2048,false,false,8
+current-suffix-list TLD,prudential,1280,<2048,false,false,8
+current-suffix-list TLD,pub,1024,<2048,false,false,8
+current-suffix-list TLD,pwc,1024,<2048,false,false,8
+current-suffix-list TLD,qpon,1280,<2048,false,false,8
+current-suffix-list TLD,quebec,1280,<2048,false,false,10
+current-suffix-list TLD,quest,1280,<2048,false,false,8
+current-suffix-list TLD,racing,1280,<2048,false,false,8
+current-suffix-list TLD,radio,1024,<2048,false,false,10
+current-suffix-list TLD,read,2048,>=2048,false,false,8
+current-suffix-list TLD,realestate,2048,>=2048,false,false,8
+current-suffix-list TLD,realtor,2048,>=2048,false,false,8
+current-suffix-list TLD,recipes,1024,<2048,false,false,8
+current-suffix-list TLD,red,1024,<2048,false,false,8
+current-suffix-list TLD,redumbrella,1024,<2048,false,false,8
+current-suffix-list TLD,rehab,1024,<2048,false,false,8
+current-suffix-list TLD,reise,1024,<2048,false,false,8
+current-suffix-list TLD,reisen,1024,<2048,false,false,8
+current-suffix-list TLD,reit,1024,<2048,false,false,8
+current-suffix-list TLD,reliance,1024,<2048,false,false,8
+current-suffix-list TLD,rent,1024,<2048,false,false,8
+current-suffix-list TLD,rentals,1024,<2048,false,false,8
+current-suffix-list TLD,repair,1024,<2048,false,false,8
+current-suffix-list TLD,report,1024,<2048,false,false,8
+current-suffix-list TLD,republican,1024,<2048,false,false,8
+current-suffix-list TLD,restaurant,1024,<2048,false,false,8
+current-suffix-list TLD,review,1280,<2048,false,false,8
+current-suffix-list TLD,reviews,1024,<2048,false,false,8
+current-suffix-list TLD,rexroth,1024,<2048,false,false,8
+current-suffix-list TLD,rich,1024,<2048,false,false,8
+current-suffix-list TLD,richardli,1024,<2048,false,false,8
+current-suffix-list TLD,ricoh,1024,<2048,false,false,8
+current-suffix-list TLD,ril,1024,<2048,false,false,8
+current-suffix-list TLD,rip,1024,<2048,false,false,8
+current-suffix-list TLD,ro,1024,<2048,true,false,8
+current-suffix-list TLD,rocks,1024,<2048,false,false,8
+current-suffix-list TLD,rogers,1024,<2048,false,false,8
+current-suffix-list TLD,room,2048,>=2048,false,false,8
+current-suffix-list TLD,rsvp,1024,<2048,false,false,8
+current-suffix-list TLD,ru,1024,<2048,false,false,8
+current-suffix-list TLD,rugby,1280,<2048,false,false,8
+current-suffix-list TLD,run,1024,<2048,false,false,8
+current-suffix-list TLD,rw,2048,>=2048,false,false,8
+current-suffix-list TLD,rwe,1024,<2048,false,false,8
+current-suffix-list TLD,ryukyu,1024,<2048,false,false,8
+current-suffix-list TLD,sa,2048,>=2048,false,false,8
+current-suffix-list TLD,saarland,1024,<2048,false,false,8
+current-suffix-list TLD,safe,2048,>=2048,false,false,8
+current-suffix-list TLD,safety,1024,<2048,false,false,8
+current-suffix-list TLD,sakura,1024,<2048,false,false,8
+current-suffix-list TLD,sale,1024,<2048,false,false,8
+current-suffix-list TLD,salon,1024,<2048,false,false,8
+current-suffix-list TLD,samsclub,1280,<2048,false,false,8
+current-suffix-list TLD,samsung,2048,>=2048,false,false,8
+current-suffix-list TLD,sandvik,1280,<2048,false,false,8
+current-suffix-list TLD,sandvikcoromant,1280,<2048,false,false,8
+current-suffix-list TLD,sanofi,1024,<2048,false,false,8
+current-suffix-list TLD,sap,1280,<2048,false,false,10
+current-suffix-list TLD,sarl,1024,<2048,false,false,8
+current-suffix-list TLD,sas,1280,<2048,false,false,8
+current-suffix-list TLD,save,2048,>=2048,false,false,8
+current-suffix-list TLD,saxo,1024,<2048,false,false,8
+current-suffix-list TLD,sb,2048,>=2048,false,false,8
+current-suffix-list TLD,sbi,1024,<2048,false,false,8
+current-suffix-list TLD,sbs,1280,<2048,false,false,8
+current-suffix-list TLD,sc,1024,<2048,false,false,8
+current-suffix-list TLD,scb,2048,>=2048,false,false,8
+current-suffix-list TLD,schaeffler,1024,<2048,false,false,8
+current-suffix-list TLD,schmidt,1280,<2048,false,false,8
+current-suffix-list TLD,scholarships,1024,<2048,false,false,8
+current-suffix-list TLD,school,1024,<2048,false,false,8
+current-suffix-list TLD,schule,1024,<2048,false,false,8
+current-suffix-list TLD,science,1280,<2048,false,false,8
+current-suffix-list TLD,scot,1280,<2048,false,false,10
+current-suffix-list TLD,se,2048,>=2048,false,false,8
+current-suffix-list TLD,search,1024,<2048,false,false,8
+current-suffix-list TLD,seat,1280,<2048,false,false,10
+current-suffix-list TLD,secure,2048,>=2048,false,false,8
+current-suffix-list TLD,security,1024,<2048,false,false,8
+current-suffix-list TLD,seek,1280,<2048,false,false,8
+current-suffix-list TLD,sener,1024,<2048,false,false,8
+current-suffix-list TLD,services,1024,<2048,false,false,8
+current-suffix-list TLD,seven,1280,<2048,false,false,8
+current-suffix-list TLD,sew,1024,<2048,false,false,8
+current-suffix-list TLD,sg,2048,>=2048,false,false,8
+current-suffix-list TLD,sh,1024,<2048,false,false,8
+current-suffix-list TLD,shangrila,1024,<2048,false,false,8
+current-suffix-list TLD,sharp,1024,<2048,false,false,8
+current-suffix-list TLD,shell,2048,>=2048,false,false,8
+current-suffix-list TLD,shia,2048,>=2048,false,false,8
+current-suffix-list TLD,shiksha,1024,<2048,false,false,8
+current-suffix-list TLD,shoes,1024,<2048,false,false,8
+current-suffix-list TLD,shop,1024,<2048,false,false,8
+current-suffix-list TLD,shopping,1024,<2048,false,false,8
+current-suffix-list TLD,shouji,2048,>=2048,false,false,8
+current-suffix-list TLD,show,1024,<2048,false,false,8
+current-suffix-list TLD,silk,2048,>=2048,false,false,8
+current-suffix-list TLD,sina,1024,<2048,true,false,8
+current-suffix-list TLD,singles,1024,<2048,false,false,8
+current-suffix-list TLD,ski,1024,<2048,false,false,8
+current-suffix-list TLD,skin,1280,<2048,false,false,8
+current-suffix-list TLD,sky,2048,>=2048,false,false,8
+current-suffix-list TLD,skype,2048,>=2048,false,false,8
+current-suffix-list TLD,smart,1024,<2048,false,false,8
+current-suffix-list TLD,smile,2048,>=2048,false,false,8
+current-suffix-list TLD,so,2048,>=2048,false,false,8
+current-suffix-list TLD,soccer,1024,<2048,false,false,8
+current-suffix-list TLD,social,1024,<2048,false,false,8
+current-suffix-list TLD,softbank,1024,<2048,false,false,8
+current-suffix-list TLD,software,1024,<2048,false,false,8
+current-suffix-list TLD,sohu,1024,<2048,false,false,8
+current-suffix-list TLD,solar,1024,<2048,false,false,8
+current-suffix-list TLD,solutions,1024,<2048,false,false,8
+current-suffix-list TLD,song,1024,<2048,false,false,8
+current-suffix-list TLD,sony,1024,<2048,false,false,8
+current-suffix-list TLD,soy,1024,<2048,false,false,8
+current-suffix-list TLD,spa,1024,<2048,false,false,8
+current-suffix-list TLD,sport,1280,<2048,false,false,10
+current-suffix-list TLD,spot,2048,>=2048,false,false,8
+current-suffix-list TLD,srl,1024,<2048,false,false,8
+current-suffix-list TLD,ss,2048,>=2048,false,false,8
+current-suffix-list TLD,stada,1024,<2048,false,false,8
+current-suffix-list TLD,staples,1280,<2048,false,false,8
+current-suffix-list TLD,star,1024,<2048,false,false,8
+current-suffix-list TLD,statebank,1024,<2048,false,false,8
+current-suffix-list TLD,statefarm,1280,<2048,false,false,8
+current-suffix-list TLD,stc,1024,<2048,false,false,8
+current-suffix-list TLD,stcgroup,1024,<2048,false,false,8
+current-suffix-list TLD,stockholm,1024,<2048,false,false,8
+current-suffix-list TLD,stream,1280,<2048,false,false,8
+current-suffix-list TLD,studio,1024,<2048,false,false,8
+current-suffix-list TLD,style,1024,<2048,false,false,8
+current-suffix-list TLD,su,1024,<2048,false,false,8
+current-suffix-list TLD,sucks,1280,<2048,false,false,8
+current-suffix-list TLD,supplies,1024,<2048,false,false,8
+current-suffix-list TLD,supply,1024,<2048,false,false,8
+current-suffix-list TLD,support,1024,<2048,false,false,8
+current-suffix-list TLD,surgery,1024,<2048,false,false,8
+current-suffix-list TLD,suzuki,1024,<2048,false,false,8
+current-suffix-list TLD,swatch,2048,>=2048,false,false,8
+current-suffix-list TLD,swiss,1280,<2048,false,false,10
+current-suffix-list TLD,sx,1024,<2048,false,false,8
+current-suffix-list TLD,systems,1024,<2048,false,false,8
+current-suffix-list TLD,tab,1280,<2048,false,false,8
+current-suffix-list TLD,taipei,1280,<2048,false,false,8
+current-suffix-list TLD,talk,2048,>=2048,false,false,8
+current-suffix-list TLD,taobao,1024,<2048,false,false,8
+current-suffix-list TLD,target,1280,<2048,false,false,8
+current-suffix-list TLD,tatamotors,1024,<2048,false,false,8
+current-suffix-list TLD,tatar,1024,<2048,false,false,8
+current-suffix-list TLD,tax,1024,<2048,false,false,8
+current-suffix-list TLD,taxi,1024,<2048,false,false,8
+current-suffix-list TLD,tci,2048,>=2048,false,false,8
+current-suffix-list TLD,td,2048,>=2048,false,false,8
+current-suffix-list TLD,tdk,1280,<2048,false,false,8
+current-suffix-list TLD,team,1024,<2048,false,false,8
+current-suffix-list TLD,technology,1024,<2048,false,false,8
+current-suffix-list TLD,tel,1280,<2048,false,false,8
+current-suffix-list TLD,temasek,1024,<2048,false,false,8
+current-suffix-list TLD,tennis,1024,<2048,false,false,8
+current-suffix-list TLD,teva,1280,<2048,false,false,8
+current-suffix-list TLD,th,1024,<2048,false,false,8
+current-suffix-list TLD,thd,1024,<2048,false,false,8
+current-suffix-list TLD,theater,1024,<2048,false,false,8
+current-suffix-list TLD,theatre,1024,<2048,false,false,8
+current-suffix-list TLD,tiaa,1024,<2048,false,false,8
+current-suffix-list TLD,tickets,1024,<2048,false,false,8
+current-suffix-list TLD,tienda,1024,<2048,false,false,8
+current-suffix-list TLD,tips,1024,<2048,false,false,8
+current-suffix-list TLD,tires,1024,<2048,false,false,8
+current-suffix-list TLD,tirol,1024,<2048,false,false,8+13
+current-suffix-list TLD,tjmaxx,1280,<2048,false,false,8
+current-suffix-list TLD,tjx,1280,<2048,false,false,8
+current-suffix-list TLD,tkmaxx,1280,<2048,false,false,8
+current-suffix-list TLD,tl,2048,>=2048,false,false,8
+current-suffix-list TLD,tm,2048,>=2048,false,false,8
+current-suffix-list TLD,tmall,1024,<2048,false,false,8
+current-suffix-list TLD,tn,2048,>=2048,false,false,8
+current-suffix-list TLD,today,1024,<2048,false,false,8
+current-suffix-list TLD,tokyo,1024,<2048,false,false,8
+current-suffix-list TLD,tools,1024,<2048,false,false,8
+current-suffix-list TLD,toray,1024,<2048,false,false,8
+current-suffix-list TLD,toshiba,1024,<2048,false,false,8
+current-suffix-list TLD,tours,1024,<2048,false,false,8
+current-suffix-list TLD,town,1024,<2048,false,false,8
+current-suffix-list TLD,toyota,1024,<2048,false,false,8
+current-suffix-list TLD,toys,1024,<2048,false,false,8
+current-suffix-list TLD,trade,1280,<2048,false,false,8
+current-suffix-list TLD,trading,1024,<2048,false,false,8
+current-suffix-list TLD,training,1024,<2048,false,false,8
+current-suffix-list TLD,travel,1024,<2048,false,false,8
+current-suffix-list TLD,travelers,1024,<2048,false,false,8
+current-suffix-list TLD,travelersinsurance,1024,<2048,false,false,8
+current-suffix-list TLD,trv,1024,<2048,false,false,8
+current-suffix-list TLD,tt,2048,>=2048,false,false,8
+current-suffix-list TLD,tube,1280,<2048,false,false,8
+current-suffix-list TLD,tui,1024,<2048,false,false,8
+current-suffix-list TLD,tunes,2048,>=2048,false,false,8
+current-suffix-list TLD,tushu,2048,>=2048,false,false,8
+current-suffix-list TLD,tv,1280,<2048,false,false,8
+current-suffix-list TLD,tvs,1024,<2048,false,false,8
+current-suffix-list TLD,ubank,1024,<2048,false,false,8
+current-suffix-list TLD,ubs,1024,<2048,false,false,8
+current-suffix-list TLD,ug,2048,>=2048,false,false,8
+current-suffix-list TLD,uk,2048,>=2048,false,false,8
+current-suffix-list TLD,unicom,1024,<2048,false,false,8
+current-suffix-list TLD,university,1024,<2048,false,false,8
+current-suffix-list TLD,ups,1024,<2048,false,false,8
+current-suffix-list TLD,us,1280,<2048,false,false,8
+current-suffix-list TLD,uy,2048,>=2048,false,false,8
+current-suffix-list TLD,uz,2048,>=2048,false,false,8
+current-suffix-list TLD,vacations,1024,<2048,false,false,8
+current-suffix-list TLD,vanguard,1024,<2048,false,false,8
+current-suffix-list TLD,vc,1024,<2048,false,false,8
+current-suffix-list TLD,ve,2048,>=2048,false,false,8
+current-suffix-list TLD,vegas,1024,<2048,false,false,8
+current-suffix-list TLD,ventures,1024,<2048,false,false,8
+current-suffix-list TLD,versicherung,2048,>=2048,false,false,8
+current-suffix-list TLD,vet,1024,<2048,false,false,8
+current-suffix-list TLD,viajes,1024,<2048,false,false,8
+current-suffix-list TLD,video,1024,<2048,false,false,8
+current-suffix-list TLD,vig,1024,<2048,false,false,8
+current-suffix-list TLD,viking,1024,<2048,false,false,8
+current-suffix-list TLD,villas,1024,<2048,false,false,8
+current-suffix-list TLD,vin,1024,<2048,false,false,8
+current-suffix-list TLD,virgin,2048,>=2048,false,false,8
+current-suffix-list TLD,visa,1024,<2048,false,false,8
+current-suffix-list TLD,vision,1024,<2048,false,false,8
+current-suffix-list TLD,viva,1024,<2048,false,false,8
+current-suffix-list TLD,vivo,1280,<2048,false,false,8
+current-suffix-list TLD,vn,1024,<2048,true,false,8
+current-suffix-list TLD,volvo,1024,<2048,false,false,8
+current-suffix-list TLD,vote,1024,<2048,false,false,8
+current-suffix-list TLD,voting,1280,<2048,false,false,8
+current-suffix-list TLD,voto,1024,<2048,false,false,8
+current-suffix-list TLD,voyage,1024,<2048,false,false,8
+current-suffix-list TLD,vu,2048,>=2048,false,false,10
+current-suffix-list TLD,wales,2048,>=2048,false,false,8
+current-suffix-list TLD,walmart,1280,<2048,false,false,8
+current-suffix-list TLD,walter,1280,<2048,false,false,8
+current-suffix-list TLD,wang,1024,<2048,false,false,8
+current-suffix-list TLD,wanggou,2048,>=2048,false,false,8
+current-suffix-list TLD,watch,1024,<2048,false,false,8
+current-suffix-list TLD,watches,1024,<2048,false,false,8
+current-suffix-list TLD,weather,1280,<2048,false,false,8
+current-suffix-list TLD,weatherchannel,1280,<2048,false,false,8
+current-suffix-list TLD,webcam,1280,<2048,false,false,8
+current-suffix-list TLD,weber,1024,<2048,false,false,8
+current-suffix-list TLD,wed,2048,>=2048,false,false,8
+current-suffix-list TLD,weibo,1024,<2048,true,false,8
+current-suffix-list TLD,weir,1024,<2048,false,false,8
+current-suffix-list TLD,whoswho,1280,<2048,false,false,8
+current-suffix-list TLD,wien,1024,<2048,false,false,8+13
+current-suffix-list TLD,williamhill,1280,<2048,false,false,8
+current-suffix-list TLD,win,1280,<2048,false,false,8
+current-suffix-list TLD,windows,2048,>=2048,false,false,8
+current-suffix-list TLD,wine,1024,<2048,false,false,8
+current-suffix-list TLD,winners,1280,<2048,false,false,8
+current-suffix-list TLD,wme,1024,<2048,false,false,8
+current-suffix-list TLD,woodside,1280,<2048,false,false,8
+current-suffix-list TLD,works,1024,<2048,false,false,8
+current-suffix-list TLD,world,1024,<2048,false,false,8
+current-suffix-list TLD,wow,2048,>=2048,false,false,8
+current-suffix-list TLD,ws,1024,<2048,true,false,8
+current-suffix-list TLD,wtc,1280,<2048,false,false,8
+current-suffix-list TLD,wtf,1024,<2048,false,false,8
+current-suffix-list TLD,xbox,2048,>=2048,false,false,8
+current-suffix-list TLD,xerox,1280,<2048,false,false,8
+current-suffix-list TLD,xin,1024,<2048,false,false,8
+current-suffix-list TLD,xyz,1024,<2048,false,false,8
+current-suffix-list TLD,yachts,1024,<2048,false,false,8
+current-suffix-list TLD,yahoo,1024,<2048,false,false,8
+current-suffix-list TLD,yamaxun,2048,>=2048,false,false,8
+current-suffix-list TLD,yodobashi,1024,<2048,false,false,8
+current-suffix-list TLD,yokohama,1024,<2048,false,false,8
+current-suffix-list TLD,you,2048,>=2048,false,false,8
+current-suffix-list TLD,youtube,1024,<2048,false,false,8
+current-suffix-list TLD,yun,2048,>=2048,false,false,8
+current-suffix-list TLD,zappos,2048,>=2048,false,false,8
+current-suffix-list TLD,zara,1024,<2048,false,false,8
+current-suffix-list TLD,zero,1024,<2048,false,false,8
+current-suffix-list TLD,zip,1024,<2048,false,false,8
+current-suffix-list TLD,zm,2048,>=2048,false,false,8
+current-suffix-list TLD,zone,1024,<2048,false,false,8
+current-suffix-list TLD,zuerich,1024,<2048,false,false,8
+imported,0fx.xyz,2048,>=2048,false,false,8
+imported,0x0ece.com,1024,<2048,false,false,8
+imported,0x0z.xyz,1024,<2048,false,false,8
+imported,0x1.company,1024,<2048,false,false,8
+imported,7mc.me,1024,<2048,false,false,8
+imported,aadil.xyz,1024,<2048,false,false,8
+imported,adamkramer.com,2048,>=2048,false,false,8
+imported,adebimpe.xyz,1024,<2048,false,false,8
+imported,adrian.money,1024,<2048,false,false,8
+imported,adz.wtf,1024,<2048,false,false,8
+imported,albertianlogan.com,1024,<2048,false,false,8
+imported,alphia.io,2048,>=2048,false,false,8
+imported,andreashofmann.xyz,1024,<2048,false,false,8
+imported,anti-cacophony.com,1024,<2048,false,false,8
+imported,atomdyne.com,1024,<2048,false,false,8
+imported,b0y.eu,2048,>=2048,false,false,8
+imported,badcode.cafe,2048,>=2048,false,false,8
+imported,bayardo.org,1024,<2048,false,false,8
+imported,beccabailey.me,1024,<2048,false,false,8
+imported,benwoodall.com,1024,<2048,true,true,8
+imported,bhargav.me,1024,<2048,false,false,8
+imported,bigtechprof.com,1024,<2048,false,false,8
+imported,blakecole.com,1024,<2048,false,false,8
+imported,blueknight.xyz,1024,<2048,false,false,8
+imported,bluesoft.com,1024,<2048,true,false,8
+imported,boorghani.com,2048,>=2048,false,false,8
+imported,bowenexchange.com,1024,<2048,false,false,8
+imported,brandonread.com,1024,<2048,false,false,8
+imported,brantly.cash,1024,<2048,false,false,8
+imported,brantly.me,1024,<2048,false,false,8
+imported,brantlymillegan.com,1024,<2048,false,false,8
+imported,brants.fr,1024,<2048,false,false,8
+imported,brianchilders.com,1024,<2048,false,false,8
+imported,brinkmann.network,2048,>=2048,false,false,8
+imported,broglio.com,1024,<2048,true,false,8
+imported,bufeteguardia.com,1024,<2048,false,false,8
+imported,bytely.com,1024,<2048,false,false,8
+imported,caas.live,1024,<2048,false,false,8
+imported,cardboard-iguana.com,2048,>=2048,false,false,8
+imported,cart.computer,1024,<2048,false,false,8
+imported,chateaumaxmin.info,2048,>=2048,false,false,8
+imported,coinsbitexchange.com,1024,<2048,false,false,8
+imported,corcoran.online,1024,<2048,true,true,8
+imported,crypto.ca,1024,<2048,false,false,8
+imported,cryptotaxlawyer.io,1024,<2048,false,false,8
+imported,dankim.xyz,1024,<2048,false,false,8
+imported,deficrypto.dev,1024,<2048,false,false,8
+imported,degentarot.xyz,1024,<2048,false,false,8
+imported,demedici.xyz,1024,<2048,false,false,8
+imported,devlin.ro,1024,<2048,false,false,8
+imported,dopamine.xyz,1024,<2048,false,false,8
+imported,duaswap.app,2048,>=2048,false,false,8
+imported,dump-storage.net,1024,<2048,false,false,8
+imported,echosturm.com,1024,<2048,false,false,8
+imported,echosturm.de,1024,<2048,false,false,8
+imported,eddieyung.com,1024,<2048,false,false,8
+imported,ejl.one,1024,<2048,false,false,8
+imported,encirca.xyz,1024,<2048,false,false,8
+imported,ensentries.xyz,1024,<2048,false,false,8
+imported,equadex.dev,1024,<2048,false,false,8
+imported,ethplay.org,2048,>=2048,false,false,8
+imported,ethreference.com,1024,<2048,false,false,8
+imported,eucliiid.xyz,1024,<2048,false,false,8
+imported,europe.org,1024,<2048,true,false,8
+imported,evmdiff.com,1024,<2048,false,false,8
+imported,fabrica.land,1024,<2048,false,false,8
+imported,fragment.xyz,1024,<2048,false,false,8
+imported,galaxybrain.org,1024,<2048,false,false,8
+imported,garettnell.com,2048,>=2048,false,false,8
+imported,gboehm.com,1024,<2048,true,false,8
+imported,ghost.love,1024,<2048,false,false,8
+imported,glauber.xyz,1024,<2048,false,false,8
+imported,greatdao.org,1024,<2048,false,false,8
+imported,gro.xyz,1024,<2048,false,false,8
+imported,gtmcknight.com,1024,<2048,false,false,8
+imported,hashtr.ee,1024,<2048,false,false,8
+imported,heliac.xyz,1024,<2048,false,false,8
+imported,hodland.xyz,1024,<2048,false,false,8
+imported,holidaaays.com,1024,<2048,false,false,8
+imported,holoreum.com,1024,<2048,false,false,8
+imported,homage.xyz,1024,<2048,false,false,8
+imported,iceq.cc,1024,<2048,false,false,8
+imported,imjascha.xyz,2048,>=2048,false,false,8
+imported,isiah.xyz,1024,<2048,false,false,8
+imported,jankremer.eu,1024,<2048,false,false,8
+imported,japes.co,1024,<2048,false,false,8
+imported,jjacobson.xyz,1024,<2048,false,false,8
+imported,jorda.org,1024,<2048,false,false,8
+imported,joshuadavis.xyz,1024,<2048,false,false,8
+imported,keysupport.org,1024,<2048,false,false,8
+imported,kico.info,1024,<2048,false,false,8
+imported,kinvestrade.com,2048,>=2048,false,false,8
+imported,kopner.com,2048,>=2048,false,false,8
+imported,lahar.xyz,1024,<2048,false,false,8
+imported,laxmikanth.dev,1024,<2048,false,false,8
+imported,layer2dao.org,2048,>=2048,false,false,8
+imported,lchuat.com,1024,<2048,true,true,8
+imported,ledgity.xyz,1024,<2048,true,false,8
+imported,libbyfinancial.com,1024,<2048,false,false,8
+imported,liondancer.com,2048,>=2048,false,false,8
+imported,livesin.space,1024,<2048,false,false,8
+imported,logadog.xyz,1024,<2048,false,false,8
+imported,looj.xyz,2048,>=2048,false,false,8
+imported,lossonidosdelviento.com,1024,<2048,false,false,8
+imported,magicduel.com,1024,<2048,false,false,8
+imported,maxpicnic.com,1024,<2048,false,false,8
+imported,mayank.design,1024,<2048,false,false,8
+imported,metagame.wtf,1024,<2048,false,false,8
+imported,mikeabundo.com,1024,<2048,false,false,8
+imported,milady.zip,1024,<2048,false,false,8
+imported,mk87.es,1024,<2048,true,false,8
+imported,mmapulsa.com,1024,<2048,false,false,8
+imported,mmirza.com,1024,<2048,false,false,8
+imported,moruzz.io,1024,<2048,false,false,8
+imported,motus.mov,1024,<2048,false,false,8
+imported,mpmarketing.xyz,1024,<2048,false,false,8
+imported,msc.fyi,1024,<2048,false,false,8
+imported,mycl.one,1024,<2048,false,false,8
+imported,nandaki.org,2048,>=2048,false,false,8
+imported,necopinus.xyz,2048,>=2048,false,false,8
+imported,nicolas.network,1024,<2048,true,false,8
+imported,nowotniak.com,1024,<2048,true,false,8
+imported,nuggs.wtf,1024,<2048,false,false,8
+imported,numeinternal.com,1024,<2048,false,false,8
+imported,oak.community,1024,<2048,false,false,8
+imported,offblocks.xyz,1024,<2048,false,false,8
+imported,omrikl.xyz,1024,<2048,false,false,8
+imported,oneone.fi,1024,<2048,true,false,8
+imported,onetree.space,1024,<2048,false,false,8
+imported,passabilities.dev,1024,<2048,false,false,8
+imported,pegasusvfx.com,1024,<2048,false,false,8
+imported,pelicanfoil.com,1024,<2048,false,false,8
+imported,pemberley.org,1024,<2048,false,false,8
+imported,pistachiomatt.xyz,1024,<2048,false,false,8
+imported,porridge.art,1024,<2048,false,false,8
+imported,prepchain.net,1024,<2048,false,false,8
+imported,psifour.com,1024,<2048,false,false,8
+imported,quip.network,1024,<2048,true,true,8
+imported,randomoracle.io,1024,<2048,false,false,8
+imported,raymondscapital.com,2048,>=2048,false,false,8
+imported,rbf.wtf,1024,<2048,false,false,8
+imported,rdur.dev,1024,<2048,false,false,8
+imported,rides.vn,1024,<2048,true,false,8
+imported,riterabbit.com,1024,<2048,false,false,8
+imported,romulus.uno,2048,>=2048,false,false,8
+imported,rug.fund,1024,<2048,false,false,8
+imported,ryota.xyz,1024,<2048,false,false,8
+imported,sakr.co,1024,<2048,false,false,8
+imported,sarang2u.net,1024,<2048,false,false,8
+imported,savagecorner.io,1024,<2048,false,false,8
+imported,scuba.tech,1024,<2048,false,false,8
+imported,seaevolution.com,1024,<2048,false,false,8
+imported,sendcrypto.money,1024,<2048,false,false,8
+imported,sendlambo.com,1024,<2048,false,false,8
+imported,sfarmer.xyz,1024,<2048,false,false,8
+imported,sherborne.xyz,1024,<2048,false,false,8
+imported,shl0ms.com,1024,<2048,false,false,8
+imported,sickdance.com,1024,<2048,false,false,8
+imported,siderek.com,2048,>=2048,false,false,8
+imported,slashpoke.com,1024,<2048,false,false,8
+imported,smartblocks.ch,1024,<2048,true,false,8
+imported,srenault.com,1024,<2048,false,false,8
+imported,stableids.com,1024,<2048,false,false,8
+imported,status.tokyo,1024,<2048,false,false,8
+imported,steevemeyner.de,2048,>=2048,false,false,8
+imported,stradle.xyz,1024,<2048,false,false,8
+imported,superlink-staging.me,1024,<2048,false,false,8
+imported,supernym.xyz,1024,<2048,false,false,8
+imported,systemtwo.io,1024,<2048,false,false,8
+imported,tally.xyz,1024,<2048,false,false,8
+imported,timwisleder.com,1024,<2048,false,false,8
+imported,tiz.io,1024,<2048,false,false,8
+imported,tradingtactics.io,1024,<2048,false,false,8
+imported,tristanrasmussen.com,1024,<2048,false,false,8
+imported,trustkeys.com,1024,<2048,false,false,8
+imported,turelier.com,1024,<2048,true,false,8
+imported,unblockreceipts.com,1024,<2048,false,false,8
+imported,ungravel.org,2048,>=2048,false,false,8
+imported,valora.xyz,1024,<2048,false,false,8
+imported,vepar.wtf,2048,>=2048,false,false,8
+imported,vonhaden.us,1024,<2048,false,false,8
+imported,vv.xyz,1024,<2048,false,false,8
+imported,wearedegen.agency,1024,<2048,false,false,8
+imported,wierzbanowski.com,1024,<2048,true,false,8
+imported,wiest.world,2048,>=2048,false,false,8
+imported,william.finance,1024,<2048,false,false,8
+imported,xqz.ca,1024,<2048,false,false,8
+imported,yanis.gr,1024,<2048,true,false,8
+imported,ygg.army,1024,<2048,false,false,8
+imported,yorke.dev,1024,<2048,false,false,8
+imported,yungwknd.xyz,1024,<2048,false,false,8
